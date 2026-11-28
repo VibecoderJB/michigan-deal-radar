@@ -2,24 +2,24 @@
  "coverage_start": "2025-11-08",
  "pipeline_version": "1.0.0",
  "last_run": {
-  "started_at": "2026-11-27T19:56:37Z",
+  "started_at": "2026-11-28T18:56:19Z",
   "window": [
-   "2026-11-17",
-   "2026-11-27"
+   "2026-11-18",
+   "2026-11-28"
   ],
   "sources": {
    "formd": {
     "status": "ok",
-    "seen": 22,
-    "new": 1,
+    "seen": 21,
+    "new": 0,
     "skipped": 21,
     "errors": 0
    },
    "8k": {
     "status": "ok",
-    "seen": 5,
+    "seen": 4,
     "new": 0,
-    "skipped": 5,
+    "skipped": 4,
     "errors": 0
    },
    "13d": {
@@ -31,11 +31,11 @@
    }
   },
   "errors": [],
-  "requests": 5,
+  "requests": 4,
   "briefings_written": [],
-  "duration_seconds": 2.4
+  "duration_seconds": 1.6
  },
- "updated_at": "2026-11-27T19:56:39Z",
+ "updated_at": "2026-11-28T18:56:21Z",
  "deal_count": 545,
  "counts_by_type": {
   "Fundraise": 343,
