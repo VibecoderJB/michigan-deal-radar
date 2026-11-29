@@ -2,10 +2,10 @@
  "coverage_start": "2025-11-08",
  "pipeline_version": "1.0.0",
  "last_run": {
-  "started_at": "2026-11-28T18:56:19Z",
+  "started_at": "2026-11-29T19:13:55Z",
   "window": [
-   "2026-11-18",
-   "2026-11-28"
+   "2026-11-19",
+   "2026-11-29"
   ],
   "sources": {
    "formd": {
@@ -33,9 +33,9 @@
   "errors": [],
   "requests": 4,
   "briefings_written": [],
-  "duration_seconds": 1.6
+  "duration_seconds": 1.0
  },
- "updated_at": "2026-11-28T18:56:21Z",
+ "updated_at": "2026-11-29T19:13:56Z",
  "deal_count": 545,
  "counts_by_type": {
   "Fundraise": 343,
