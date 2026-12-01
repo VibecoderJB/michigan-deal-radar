@@ -1,0 +1,239 @@
+{
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "generated_at": "2026-12-01T00:04:12Z",
+ "headline": "21 Michigan deals, $12.1M raised — led by Alta Equipment Group Inc.",
+ "stats": {
+  "deal_count": 21,
+  "by_type": {
+   "Fundraise": 17,
+   "M&A": 1,
+   "Material Agreement": 1,
+   "Stake": 2
+  },
+  "capital_raised": 12092462,
+  "capital_targeted": 30213630,
+  "fund_count": 2
+ },
+ "trailing_4wk": {
+  "deal_count": 9.8,
+  "capital_raised": 38707739.5
+ },
+ "change_vs_trailing": {
+  "deal_count_pct": 115.4,
+  "capital_raised_pct": -68.8
+ },
+ "top_deals": [
+  {
+   "id": "8K-0001193125-26-472368",
+   "company": "Alta Equipment Group Inc.",
+   "ticker": "ALTG",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Livonia",
+   "sector": "Consumer & Retail",
+   "amount": 272500000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Alta Equipment Group Inc. (ALTG) disclosed a definitive merger/acquisition agreement with DRAGSA 120 LLC; filing cites a figure of ~$272.5M.",
+   "filed": "2026-11-23"
+  },
+  {
+   "id": "D-2166126-021-605902",
+   "company": "Gtf Technologies Holdings, Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Ada",
+   "sector": "Manufacturing & Automotive",
+   "amount": 8000000.0,
+   "amount_sold": 841275.0,
+   "amount_is_estimate": false,
+   "summary": "Gtf Technologies Holdings, Inc., an Ada-based manufacturing company, filed a $8M equity offering under Rule 506(b); $841.3K sold to 8 investors.",
+   "filed": "2026-11-24"
+  },
+  {
+   "id": "D-2151729-021-599334",
+   "company": "Boch Investment Fund, LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 6000000.0,
+   "amount_sold": 0.0,
+   "amount_is_estimate": false,
+   "summary": "Boch Investment Fund, LLC, a Bloomfield Hills-based private equity fund, disclosed a $6M raise; $0 sold. (Amended filing.)",
+   "filed": "2026-11-23"
+  },
+  {
+   "id": "D-2165934-021-605889",
+   "company": "Hillside Channing Alpha Tech Investors LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Farmington Hills",
+   "sector": "Real Estate",
+   "amount": 5322500.0,
+   "amount_sold": 4955000.0,
+   "amount_is_estimate": false,
+   "summary": "Hillside Channing Alpha Tech Investors LLC, a Farmington Hills-based commercial real estate company, filed a $5.3M equity offering under Rule 506(b); $5M sold to 34 investors.",
+   "filed": "2026-11-24"
+  },
+  {
+   "id": "D-1622872-021-590234",
+   "company": "Akadeum Life Sciences, Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Ann Arbor",
+   "sector": "Health Care & Life Sciences",
+   "amount": 5027230.0,
+   "amount_sold": 3932287.0,
+   "amount_is_estimate": false,
+   "summary": "Akadeum Life Sciences, Inc., an Ann Arbor-based biotechnology company, filed a $5M equity offering under Rule 506(b); $3.9M sold to 18 investors. (Amended filing.)",
+   "filed": "2026-11-24"
+  }
+ ],
+ "new_funds": [
+  {
+   "id": "D-2151729-021-599334",
+   "company": "Boch Investment Fund, LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 6000000.0,
+   "amount_sold": 0.0,
+   "amount_is_estimate": false,
+   "summary": "Boch Investment Fund, LLC, a Bloomfield Hills-based private equity fund, disclosed a $6M raise; $0 sold. (Amended filing.)",
+   "filed": "2026-11-23"
+  },
+  {
+   "id": "D-2149794-021-605377",
+   "company": "TRM Equity Fund III LP",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "Southfield",
+   "sector": "Private Funds",
+   "amount": 0.0,
+   "amount_sold": 0.0,
+   "amount_is_estimate": false,
+   "summary": "TRM Equity Fund III LP, a Southfield-based private equity fund, disclosed an open-ended (indefinite) raise; $0 sold. (Amended filing.)",
+   "filed": "2026-11-24"
+  }
+ ],
+ "notable_ma": [
+  {
+   "id": "13D-0001213900-26-124271",
+   "company": "Alta Equipment Group Inc.",
+   "ticker": "ALTG",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "Livonia",
+   "sector": "Consumer & Retail",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Ryan Greenawalt reported a 17.1% stake in Alta Equipment Group Inc. (ALTG) (Schedule 13D/A amendment 3).",
+   "filed": "2026-11-25"
+  },
+  {
+   "id": "13D-0001193125-26-475637",
+   "company": "Alta Equipment Group Inc.",
+   "ticker": "ALTG",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "Livonia",
+   "sector": "Consumer & Retail",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Mill Road Capital III, L.P. and others reported a 13.3% stake in Alta Equipment Group Inc. (ALTG) (Schedule 13D/A amendment 11).",
+   "filed": "2026-11-24"
+  },
+  {
+   "id": "8K-0001193125-26-472368",
+   "company": "Alta Equipment Group Inc.",
+   "ticker": "ALTG",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Livonia",
+   "sector": "Consumer & Retail",
+   "amount": 272500000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Alta Equipment Group Inc. (ALTG) disclosed a definitive merger/acquisition agreement with DRAGSA 120 LLC; filing cites a figure of ~$272.5M.",
+   "filed": "2026-11-23"
+  }
+ ],
+ "material_agreements": [
+  {
+   "id": "8K-0001193125-26-475911",
+   "company": "DTE Energy Co",
+   "ticker": "DTE",
+   "type": "Material Agreement",
+   "subtype": "Credit Facility",
+   "city": "Detroit",
+   "sector": "Energy & Utilities",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "DTE Energy Co (DTE) entered into a material definitive agreement (credit facility).",
+   "filed": "2026-11-24"
+  }
+ ],
+ "top_sectors": [
+  {
+   "sector": "Real Estate",
+   "count": 11,
+   "amount": 7268900.0
+  },
+  {
+   "sector": "Consumer & Retail",
+   "count": 3,
+   "amount": 0.0
+  },
+  {
+   "sector": "Health Care & Life Sciences",
+   "count": 2,
+   "amount": 3982287.0
+  },
+  {
+   "sector": "Private Funds",
+   "count": 2,
+   "amount": 0.0
+  },
+  {
+   "sector": "Manufacturing & Automotive",
+   "count": 1,
+   "amount": 841275.0
+  }
+ ],
+ "talking_points": [
+  {
+   "topic": "Capital formation",
+   "text": "Michigan issuers reported $12.1M sold across 17 Form D filings this week, down 69% vs. the prior 4-week average. The largest was Gtf Technologies Holdings, Inc. (Ada, Manufacturing) targeting $8M. Good question to ask: are founders in manufacturing & automotive favoring equity rounds over venture debt right now?",
+   "deal_ids": [
+    "D-2166126-021-605902"
+   ]
+  },
+  {
+   "topic": "M&A",
+   "text": "Alta Equipment Group Inc. (ALTG) disclosed a deal with DRAGSA 120 LLC. Use it to ask how buyers are valuing Michigan consumer & retail assets and whether consolidation is accelerating.",
+   "deal_ids": [
+    "8K-0001193125-26-472368"
+   ]
+  },
+  {
+   "topic": "Fund formation",
+   "text": "2 Michigan-based pooled funds filed Form Ds, reporting $0 raised so far — led by Boch Investment Fund, LLC (Private Equity Fund). A natural opener: what are LPs asking Michigan sponsors for in today's fundraising market?",
+   "deal_ids": [
+    "D-2151729-021-599334",
+    "D-2149794-021-605377"
+   ]
+  }
+ ]
+}

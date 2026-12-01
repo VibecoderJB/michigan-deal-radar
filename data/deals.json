@@ -1,9 +1,87 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T19:13:56Z",
+ "generated_at": "2026-12-01T00:04:12Z",
  "state": "MI",
  "count": 545,
  "deals": [
+  {
+   "id": "D-2130440-021-599907",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D/A",
+   "accession": "0002130440-26-000004",
+   "company": "Swarm Defense Technologies, Inc.",
+   "cik": "2130440",
+   "ticker": null,
+   "city": "Auburn Hills",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-11-30",
+   "event_date": "2026-09-16",
+   "amount": 2290000.0,
+   "amount_sold": 2290000.0,
+   "amount_is_estimate": false,
+   "summary": "Swarm Defense Technologies, Inc., an Auburn Hills-based technology company, filed a $2.3M SAFE offering under Rule 506(b); $2.3M sold to 7 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Kyle Dorosz",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 2290000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 7.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Simple Agreement for Future Equity (SAFE)"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-599907"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000004/0002130440-26-000004-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000004/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002130440-26-000002",
+     "filed": "2026-10-05",
+     "form": "D",
+     "amount_sold": 2000000.0
+    },
+    {
+     "accession": "0002130440-26-000003",
+     "filed": "2026-10-09",
+     "form": "D/A",
+     "amount_sold": 2040000.0
+    },
+    {
+     "accession": "0002130440-26-000004",
+     "filed": "2026-11-30",
+     "form": "D/A",
+     "amount_sold": 2290000.0
+    }
+   ],
+   "first_filed": "2026-10-05"
+  },
   {
    "id": "D-2166411-021-606146",
    "type": "Fundraise",
@@ -5422,78 +5500,6 @@
      "amount_sold": 850000.0
     }
    ]
-  },
-  {
-   "id": "D-2130440-021-599907",
-   "type": "Fundraise",
-   "subtype": "Private Placement",
-   "form": "D/A",
-   "accession": "0002130440-26-000003",
-   "company": "Swarm Defense Technologies, Inc.",
-   "cik": "2130440",
-   "ticker": null,
-   "city": "Auburn Hills",
-   "state": "MI",
-   "industry": "Other Technology",
-   "sector": "Technology",
-   "filed": "2026-10-09",
-   "event_date": "2026-09-16",
-   "amount": 2040000.0,
-   "amount_sold": 2040000.0,
-   "amount_is_estimate": false,
-   "summary": "Swarm Defense Technologies, Inc., an Auburn Hills-based technology company, filed a $2M SAFE offering under Rule 506(b); $2M sold to 3 investors. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Kyle Dorosz",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": null
-    }
-   ],
-   "details": {
-    "total_offering_amount": 2040000.0,
-    "offering_indefinite": false,
-    "total_remaining": 0.0,
-    "investor_count": 3.0,
-    "minimum_investment": 0.0,
-    "securities": [
-     "Simple Agreement for Future Equity (SAFE)"
-    ],
-    "exemptions": [
-     "Rule 506(b)"
-    ],
-    "entity_type": "Corporation",
-    "jurisdiction": "Delaware",
-    "year_of_inc": "2026",
-    "revenue_range": "Decline to Disclose",
-    "fund_type": null,
-    "is_pooled_fund": false,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-599907"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000003/0002130440-26-000003-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000003/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0002130440-26-000002",
-     "filed": "2026-10-05",
-     "form": "D",
-     "amount_sold": 2000000.0
-    },
-    {
-     "accession": "0002130440-26-000003",
-     "filed": "2026-10-09",
-     "form": "D/A",
-     "amount_sold": 2040000.0
-    }
-   ],
-   "first_filed": "2026-10-05"
   },
   {
    "id": "D-2021228-021-600545",

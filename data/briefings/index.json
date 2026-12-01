@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-11-29T19:13:56Z",
+ "generated_at": "2026-12-01T00:04:12Z",
  "weeks": [
+  {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "headline": "21 Michigan deals, $12.1M raised — led by Alta Equipment Group Inc.",
+   "deal_count": 21,
+   "capital_raised": 12092462
+  },
   {
    "week_start": "2026-11-16",
    "week_end": "2026-11-22",
