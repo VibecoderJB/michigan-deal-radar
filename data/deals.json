@@ -1,9 +1,209 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T00:04:12Z",
+ "generated_at": "2026-12-02T08:59:48Z",
  "state": "MI",
- "count": 545,
+ "count": 549,
  "deals": [
+  {
+   "id": "D-2130440-021-606428",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002130440-26-000005",
+   "company": "Swarm Defense Technologies, Inc.",
+   "cik": "2130440",
+   "ticker": null,
+   "city": "Auburn Hills",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-01",
+   "event_date": "2026-11-17",
+   "amount": 12500000.0,
+   "amount_sold": 9000000.0,
+   "amount_is_estimate": false,
+   "summary": "Swarm Defense Technologies, Inc., an Auburn Hills-based technology company, filed a $12.5M debt and options/warrants offering under Rule 506(b); $9M sold to 7 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Kyle Dorosz",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Executive Officer"
+    },
+    {
+     "name": "Matthew Shalhoub",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Financial Officer"
+    },
+    {
+     "name": "Hannan Fleiman",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Business Officer"
+    },
+    {
+     "name": "Adam Wright",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "President"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 12500000.0,
+    "offering_indefinite": false,
+    "total_remaining": 3500000.0,
+    "investor_count": 7.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Debt",
+     "Options/Warrants",
+     "Security to be Acquired"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-606428"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000005/0002130440-26-000005-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000005/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002130440-26-000005",
+     "filed": "2026-12-01",
+     "form": "D",
+     "amount_sold": 9000000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2093124-021-606449",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002093124-26-000001",
+   "company": "Marlow Group LLC",
+   "cik": "2093124",
+   "ticker": null,
+   "city": "Traverse City",
+   "state": "MI",
+   "industry": "Lodging and Conventions",
+   "sector": "Travel & Hospitality",
+   "filed": "2026-12-01",
+   "event_date": "2026-11-24",
+   "amount": 1000000.0,
+   "amount_sold": 200000.0,
+   "amount_is_estimate": false,
+   "summary": "Marlow Group LLC, a Traverse City-based lodging and conventions company, filed a $1M equity offering under Rule 506(b); $200K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Gregory P. Kris",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager"
+    },
+    {
+     "name": "Katherine M. Boyer",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 800000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 10000.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2021",
+    "revenue_range": "$1 - $1,000,000",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-606449"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2093124/000209312426000001/0002093124-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2093124/000209312426000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002093124-26-000001",
+     "filed": "2026-12-01",
+     "form": "D",
+     "amount_sold": 200000.0
+    }
+   ]
+  },
+  {
+   "id": "8K-0000885550-26-000214",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "form": "8-K",
+   "accession": "0000885550-26-000214",
+   "company": "Credit Acceptance Corp",
+   "cik": "885550",
+   "ticker": "CACC",
+   "city": "Southfield",
+   "state": "MI",
+   "industry": "Banking & Credit",
+   "sector": "Financial Services",
+   "filed": "2026-12-01",
+   "event_date": null,
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Credit Acceptance Corp (CACC) entered into a material definitive agreement.",
+   "excerpt": "The information set forth below under",
+   "counterparty": null,
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Creation of a Direct Financial Obligation",
+     "Other Events",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "6141"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/885550/000088555026000214/0000885550-26-000214-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/885550/000088555026000214/cacc-20261124.htm"
+  },
   {
    "id": "D-2130440-021-599907",
    "type": "Fundraise",
@@ -81,6 +281,60 @@
     }
    ],
    "first_filed": "2026-10-05"
+  },
+  {
+   "id": "13D-0002097390-26-000009",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "form": "SCHEDULE 13D/A",
+   "accession": "0002097390-26-000009",
+   "company": "Workhorse Group Inc.",
+   "cik": "1425287",
+   "ticker": "WKHS",
+   "city": "WIXOM",
+   "state": "MI",
+   "industry": "Motor Vehicles & Parts",
+   "sector": "Manufacturing & Automotive",
+   "filed": "2026-11-30",
+   "event_date": "2026-11-25",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Motive GM Holdings II LLC and others reported a 75.1% stake in Workhorse Group Inc. (WKHS) (Schedule 13D/A amendment 2).",
+   "excerpt": "Item 4 of the Original Schedule 13D is hereby amended to add the following after the last paragraph: The 76,320.00 shares reported herein were acquired for investment purposes.",
+   "counterparty": "Motive GM Holdings II LLC",
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Motive GM Holdings II LLC",
+     "roles": [
+      "75.1% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Magness Gary D",
+     "roles": [
+      "75.1% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "GMIT Lending Company, LLC",
+     "roles": [
+      "75.1% of class"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "percent_of_class": 75.1,
+    "security_class": "Common Stock, $0.001 par value",
+    "cusip": "98138J503",
+    "amendment_no": "2"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1425287/000209739026000009/0002097390-26-000009-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1425287/000209739026000009/primary_doc.xml"
   },
   {
    "id": "D-2166411-021-606146",
