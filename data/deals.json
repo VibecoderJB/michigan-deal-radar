@@ -1,9 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T08:59:48Z",
+ "generated_at": "2026-12-03T13:21:16Z",
  "state": "MI",
- "count": 549,
+ "count": 550,
  "deals": [
+  {
+   "id": "13D-0002097390-26-000010",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "form": "SCHEDULE 13D/A",
+   "accession": "0002097390-26-000010",
+   "company": "Workhorse Group Inc.",
+   "cik": "1425287",
+   "ticker": "WKHS",
+   "city": "WIXOM",
+   "state": "MI",
+   "industry": "Motor Vehicles & Parts",
+   "sector": "Manufacturing & Automotive",
+   "filed": "2026-12-02",
+   "event_date": "2026-11-30",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Motive GM Holdings II LLC and others reported a 76.3% stake in Workhorse Group Inc. (WKHS) (Schedule 13D/A amendment 3).",
+   "excerpt": "Item 4 of the Original Schedule 13D is hereby amended to add the following after the last paragraph: The 134,880.00 shares reported herein were acquired for investment purposes.",
+   "counterparty": "Motive GM Holdings II LLC",
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Motive GM Holdings II LLC",
+     "roles": [
+      "76.3% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Magness Gary D",
+     "roles": [
+      "76.3% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "GMIT Lending Company, LLC",
+     "roles": [
+      "76.3% of class"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "percent_of_class": 76.3,
+    "security_class": "Common Stock, $0.001 par value",
+    "cusip": "98138J503",
+    "amendment_no": "3"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1425287/000209739026000010/0002097390-26-000010-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1425287/000209739026000010/primary_doc.xml"
+  },
   {
    "id": "D-2130440-021-606428",
    "type": "Fundraise",
