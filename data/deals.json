@@ -1,9 +1,81 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T13:21:16Z",
+ "generated_at": "2026-12-04T19:42:40Z",
  "state": "MI",
- "count": 550,
+ "count": 551,
  "deals": [
+  {
+   "id": "D-2165443-021-606934",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002165443-26-000001",
+   "company": "State of Stick, Co. Inc.",
+   "cik": "2165443",
+   "ticker": null,
+   "city": "Battle Creek",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-03",
+   "event_date": null,
+   "amount": 3000000.0,
+   "amount_sold": 0.0,
+   "amount_is_estimate": false,
+   "summary": "State of Stick, Co. Inc., a Battle Creek-based technology company, filed a $3M SAFE offering under Rule 506(c); $0 sold.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Andrea Marie Cozart-Lundin",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "CEO"
+    },
+    {
+     "name": "Amy Ruth Cozart-Lundin",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "CLO"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 3000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 3000000.0,
+    "investor_count": 0.0,
+    "minimum_investment": 10000.0,
+    "securities": [
+     "Simple Agreement for Future Equity (SAFE)"
+    ],
+    "exemptions": [
+     "Rule 506(c)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "$1 - $1,000,000",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": true,
+    "file_number": "021-606934"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2165443/000216544326000001/0002165443-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2165443/000216544326000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002165443-26-000001",
+     "filed": "2026-12-03",
+     "form": "D",
+     "amount_sold": 0.0
+    }
+   ]
+  },
   {
    "id": "13D-0002097390-26-000010",
    "type": "Stake",
