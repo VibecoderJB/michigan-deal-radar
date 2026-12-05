@@ -1,9 +1,110 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:42:40Z",
+ "generated_at": "2026-12-05T19:15:20Z",
  "state": "MI",
- "count": 551,
+ "count": 553,
  "deals": [
+  {
+   "id": "8K-0001213900-26-126937",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "form": "8-K",
+   "accession": "0001213900-26-126937",
+   "company": "Bluerock Acquisition Corp.",
+   "cik": "2081532",
+   "ticker": "BLRK",
+   "city": "Southfield",
+   "state": "MI",
+   "industry": "Holding & Investment Offices",
+   "sector": "Financial Services",
+   "filed": "2026-12-04",
+   "event_date": null,
+   "amount": 7600000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Bluerock Acquisition Corp. (BLRK) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$7.6M.",
+   "excerpt": "As previously announced, on July 31, 2026, Bluerock Acquisition Corp., a Cayman Islands exempted company (\"Bluerock\", which entity will transfer by way of continuation and domesticate as a Delaware corporation (the \"Domestication\") prior to the closing of the Business Combination (as defined below), such post-Domestication entity, \"New Yellow.ai\"), entered into a Business Combination Agreement (as it may be amended…",
+   "counterparty": null,
+   "items": [
+    "1.01",
+    "3.02",
+    "7.01",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Unregistered Sales of Equity Securities",
+     "Regulation FD Disclosure",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "6770"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126937/0001213900-26-126937-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126937/ea0314017-8k425_bluerock.htm"
+  },
+  {
+   "id": "13D-0000950142-26-003210",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "form": "SCHEDULE 13D/A",
+   "accession": "0000950142-26-003210",
+   "company": "Rocket Companies, Inc.",
+   "cik": "1805284",
+   "ticker": "RKT",
+   "city": "Detroit",
+   "state": "MI",
+   "industry": "Banking & Credit",
+   "sector": "Financial Services",
+   "filed": "2026-12-04",
+   "event_date": "2026-12-02",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Daniel Gilbert and others reported a 53.89% stake in Rocket Companies, Inc. (RKT) (Schedule 13D/A amendment 3).",
+   "excerpt": null,
+   "counterparty": "Daniel Gilbert",
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Daniel Gilbert",
+     "roles": [
+      "53.89% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Daniel B. Gilbert Trust u/a/d 12/23/96",
+     "roles": [
+      "24.12% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "The Daniel B. Gilbert 2025 GRAT",
+     "roles": [
+      "15.86% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Jennifer Gilbert",
+     "roles": [
+      "9.66% of class"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "percent_of_class": 53.89,
+    "security_class": "Class A common stock, $0.00001 par value",
+    "cusip": "77311W101",
+    "amendment_no": "3"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014226003210/0000950142-26-003210-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1805284/000095014226003210/primary_doc.xml"
+  },
   {
    "id": "D-2165443-021-606934",
    "type": "Fundraise",
