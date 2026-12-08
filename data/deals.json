@@ -1,9 +1,148 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T19:16:09Z",
+ "generated_at": "2026-12-08T00:31:03Z",
  "state": "MI",
- "count": 553,
+ "count": 555,
  "deals": [
+  {
+   "id": "D-2168734-021-607191",
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "form": "D",
+   "accession": "0002168734-26-000001",
+   "company": "INVMW Heritage Place Investor LLC",
+   "cik": "2168734",
+   "ticker": null,
+   "city": "Detroit",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-07",
+   "event_date": "2026-11-07",
+   "amount": 600000.0,
+   "amount_sold": 600000.0,
+   "amount_is_estimate": false,
+   "summary": "INVMW Heritage Place Investor LLC, a Detroit-based company, filed a Form D tied to a business combination (acquisition or merger); $600K of equity issued to 12 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "John Pettinger",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 600000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 12.0,
+    "minimum_investment": 25000.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "$1 - $1,000,000",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": true,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607191"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168734/000216873426000001/0002168734-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168734/000216873426000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168734-26-000001",
+     "filed": "2026-12-07",
+     "form": "D",
+     "amount_sold": 600000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168056-021-607214",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002168056-26-000001",
+   "company": "Nox Metals Inc.",
+   "cik": "2168056",
+   "ticker": null,
+   "city": "Ferndale",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-07",
+   "event_date": "2026-11-18",
+   "amount": 41161401.0,
+   "amount_sold": 26156401.0,
+   "amount_is_estimate": false,
+   "summary": "Nox Metals Inc., a Ferndale-based technology company, filed a $41.2M equity and options/warrants offering under Rule 506(b); $26.2M sold to 27 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Zane Hengsperger",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Adrian Mag",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 41161401.0,
+    "offering_indefinite": false,
+    "total_remaining": 15005000.0,
+    "investor_count": 27.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity",
+     "Options/Warrants"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2025",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607214"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168056/000216805626000001/0002168056-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168056/000216805626000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168056-26-000001",
+     "filed": "2026-12-07",
+     "form": "D",
+     "amount_sold": 26156401.0
+    }
+   ]
+  },
   {
    "id": "8K-0001213900-26-126937",
    "type": "M&A",

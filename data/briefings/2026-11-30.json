@@ -1,0 +1,218 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "generated_at": "2026-12-08T00:31:03Z",
+ "headline": "9 Michigan deals, $11.5M raised — led by Swarm Defense Technologies, Inc.",
+ "stats": {
+  "deal_count": 9,
+  "by_type": {
+   "Fundraise": 4,
+   "M&A": 1,
+   "Material Agreement": 1,
+   "Stake": 3
+  },
+  "capital_raised": 11490000,
+  "capital_targeted": 18790000,
+  "fund_count": 0
+ },
+ "trailing_4wk": {
+  "deal_count": 13.0,
+  "capital_raised": 34873355.0
+ },
+ "change_vs_trailing": {
+  "deal_count_pct": -30.8,
+  "capital_raised_pct": -67.1
+ },
+ "top_deals": [
+  {
+   "id": "D-2130440-021-606428",
+   "company": "Swarm Defense Technologies, Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Auburn Hills",
+   "sector": "Technology",
+   "amount": 12500000.0,
+   "amount_sold": 9000000.0,
+   "amount_is_estimate": false,
+   "summary": "Swarm Defense Technologies, Inc., an Auburn Hills-based technology company, filed a $12.5M debt and options/warrants offering under Rule 506(b); $9M sold to 7 investors.",
+   "filed": "2026-12-01"
+  },
+  {
+   "id": "8K-0001213900-26-126937",
+   "company": "Bluerock Acquisition Corp.",
+   "ticker": "BLRK",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Southfield",
+   "sector": "Financial Services",
+   "amount": 7600000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Bluerock Acquisition Corp. (BLRK) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$7.6M.",
+   "filed": "2026-12-04"
+  },
+  {
+   "id": "D-2165443-021-606934",
+   "company": "State of Stick, Co. Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Battle Creek",
+   "sector": "Technology",
+   "amount": 3000000.0,
+   "amount_sold": 0.0,
+   "amount_is_estimate": false,
+   "summary": "State of Stick, Co. Inc., a Battle Creek-based technology company, filed a $3M SAFE offering under Rule 506(c); $0 sold.",
+   "filed": "2026-12-03"
+  },
+  {
+   "id": "D-2130440-021-599907",
+   "company": "Swarm Defense Technologies, Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Auburn Hills",
+   "sector": "Technology",
+   "amount": 2290000.0,
+   "amount_sold": 2290000.0,
+   "amount_is_estimate": false,
+   "summary": "Swarm Defense Technologies, Inc., an Auburn Hills-based technology company, filed a $2.3M SAFE offering under Rule 506(b); $2.3M sold to 7 investors. (Amended filing.)",
+   "filed": "2026-11-30"
+  },
+  {
+   "id": "D-2093124-021-606449",
+   "company": "Marlow Group LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Traverse City",
+   "sector": "Travel & Hospitality",
+   "amount": 1000000.0,
+   "amount_sold": 200000.0,
+   "amount_is_estimate": false,
+   "summary": "Marlow Group LLC, a Traverse City-based lodging and conventions company, filed a $1M equity offering under Rule 506(b); $200K sold to 1 investor.",
+   "filed": "2026-12-01"
+  }
+ ],
+ "new_funds": [],
+ "notable_ma": [
+  {
+   "id": "8K-0001213900-26-126937",
+   "company": "Bluerock Acquisition Corp.",
+   "ticker": "BLRK",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Southfield",
+   "sector": "Financial Services",
+   "amount": 7600000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Bluerock Acquisition Corp. (BLRK) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$7.6M.",
+   "filed": "2026-12-04"
+  },
+  {
+   "id": "13D-0000950142-26-003210",
+   "company": "Rocket Companies, Inc.",
+   "ticker": "RKT",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "Detroit",
+   "sector": "Financial Services",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Daniel Gilbert and others reported a 53.89% stake in Rocket Companies, Inc. (RKT) (Schedule 13D/A amendment 3).",
+   "filed": "2026-12-04"
+  },
+  {
+   "id": "13D-0002097390-26-000010",
+   "company": "Workhorse Group Inc.",
+   "ticker": "WKHS",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "WIXOM",
+   "sector": "Manufacturing & Automotive",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Motive GM Holdings II LLC and others reported a 76.3% stake in Workhorse Group Inc. (WKHS) (Schedule 13D/A amendment 3).",
+   "filed": "2026-12-02"
+  },
+  {
+   "id": "13D-0002097390-26-000009",
+   "company": "Workhorse Group Inc.",
+   "ticker": "WKHS",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "WIXOM",
+   "sector": "Manufacturing & Automotive",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Motive GM Holdings II LLC and others reported a 75.1% stake in Workhorse Group Inc. (WKHS) (Schedule 13D/A amendment 2).",
+   "filed": "2026-11-30"
+  }
+ ],
+ "material_agreements": [
+  {
+   "id": "8K-0000885550-26-000214",
+   "company": "Credit Acceptance Corp",
+   "ticker": "CACC",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "city": "Southfield",
+   "sector": "Financial Services",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Credit Acceptance Corp (CACC) entered into a material definitive agreement.",
+   "filed": "2026-12-01"
+  }
+ ],
+ "top_sectors": [
+  {
+   "sector": "Technology",
+   "count": 3,
+   "amount": 11290000.0
+  },
+  {
+   "sector": "Financial Services",
+   "count": 3,
+   "amount": 0.0
+  },
+  {
+   "sector": "Manufacturing & Automotive",
+   "count": 2,
+   "amount": 0.0
+  },
+  {
+   "sector": "Travel & Hospitality",
+   "count": 1,
+   "amount": 200000.0
+  }
+ ],
+ "talking_points": [
+  {
+   "topic": "Capital formation",
+   "text": "Michigan issuers reported $11.5M sold across 4 Form D filings this week, down 67% vs. the prior 4-week average. The largest was Swarm Defense Technologies, Inc. (Auburn Hills, Other Technology) targeting $12.5M. Good question to ask: are founders in technology favoring equity rounds over venture debt right now?",
+   "deal_ids": [
+    "D-2130440-021-606428"
+   ]
+  },
+  {
+   "topic": "M&A",
+   "text": "Bluerock Acquisition Corp. (BLRK) disclosed a deal. Use it to ask how buyers are valuing Michigan financial services assets and whether consolidation is accelerating.",
+   "deal_ids": [
+    "8K-0001213900-26-126937"
+   ]
+  },
+  {
+   "topic": "Ownership moves",
+   "text": "Motive GM Holdings II LLC and others reported a 76.3% stake in Workhorse Group Inc. (WKHS) (Schedule 13D/A amendment 3). Schedule 13D filers can push for strategic change, so it's worth asking whether shareholders see a sale or restructuring on the table.",
+   "deal_ids": [
+    "13D-0002097390-26-000010"
+   ]
+  }
+ ]
+}
