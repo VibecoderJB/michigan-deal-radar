@@ -1,9 +1,443 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T22:23:14Z",
+ "generated_at": "2026-12-10T01:29:48Z",
  "state": "MI",
- "count": 555,
+ "count": 559,
  "deals": [
+  {
+   "id": "D-2168952-021-607528",
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "form": "D",
+   "accession": "0002168952-26-000001",
+   "company": "Xyzw Capital Partners LP",
+   "cik": "2168952",
+   "ticker": null,
+   "city": "Birmingham",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-09",
+   "event_date": "2026-12-03",
+   "amount": 1040000.0,
+   "amount_sold": 1040000.0,
+   "amount_is_estimate": false,
+   "summary": "Xyzw Capital Partners LP, a Birmingham-based hedge fund, disclosed an open-ended (indefinite) raise; $1M sold to 3 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "David James Amirault",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Manager of the Investment Manager of the Issuer."
+    },
+    {
+     "name": "n/a n/a XYZW GP LLC",
+     "roles": [
+      "Promoter"
+     ],
+     "clarification": "General Partner of the Issuer."
+    },
+    {
+     "name": "n/a n/a XYZW Capital Management LLC",
+     "roles": [
+      "Promoter"
+     ],
+     "clarification": "Investment Manager of the Issuer."
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 3.0,
+    "minimum_investment": 25000.0,
+    "securities": [
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": null,
+    "fund_type": "Hedge Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607528"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168952/000216895226000001/0002168952-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168952/000216895226000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168952-26-000001",
+     "filed": "2026-12-09",
+     "form": "D",
+     "amount_sold": 1040000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168397-021-607568",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002080612-26-000072",
+   "company": "Balosmark, Inc.",
+   "cik": "2168397",
+   "ticker": null,
+   "city": "Kalamazoo",
+   "state": "MI",
+   "industry": "Other Health Care",
+   "sector": "Health Care & Life Sciences",
+   "filed": "2026-12-09",
+   "event_date": "2026-11-30",
+   "amount": 2855000.0,
+   "amount_sold": 2855000.0,
+   "amount_is_estimate": false,
+   "summary": "Balosmark, Inc., a Kalamazoo-based health care company, filed a $2.9M equity offering under Rule 506(b); $2.9M sold to 28 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Tim Fischell",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Nancy Newman",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "David Fischell",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Frank Saltiel",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 2855000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 28.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2024",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607568"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168397/000208061226000072/0002080612-26-000072-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168397/000208061226000072/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002080612-26-000072",
+     "filed": "2026-12-09",
+     "form": "D",
+     "amount_sold": 2855000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2108121-021-607602",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0001213900-26-128082",
+   "company": "Ionetix Corp / DE /",
+   "cik": "2108121",
+   "ticker": null,
+   "city": "Lansing",
+   "state": "MI",
+   "industry": "Pharmaceuticals",
+   "sector": "Health Care & Life Sciences",
+   "filed": "2026-12-09",
+   "event_date": "2026-10-26",
+   "amount": 20000000.0,
+   "amount_sold": 700000.0,
+   "amount_is_estimate": false,
+   "summary": "Ionetix Corp / DE /, a Lansing-based pharmaceuticals company, filed a $20M equity offering under Rule 506(b); $700K sold to 3 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Kevin Cameron",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Phieu Phun",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Gregory Martin",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Michael Stewart",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Michael Tarnok",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Douglas Boothe",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 20000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 19300000.0,
+    "investor_count": 3.0,
+    "minimum_investment": 100000.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 90565.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607602"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/0001213900-26-128082-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2108121/000121390026128082/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0001213900-26-128082",
+     "filed": "2026-12-09",
+     "form": "D",
+     "amount_sold": 700000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168916-021-607362",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002168916-26-000001",
+   "company": "STADIUMTREK Investco LLC",
+   "cik": "2168916",
+   "ticker": null,
+   "city": "Holland",
+   "state": "MI",
+   "industry": "Other",
+   "sector": "Other",
+   "filed": "2026-12-08",
+   "event_date": "2026-11-30",
+   "amount": 50000.0,
+   "amount_sold": 50000.0,
+   "amount_is_estimate": false,
+   "summary": "STADIUMTREK Investco LLC, a Holland-based company, filed an indefinite-size equity offering under Rule 506(b); $50K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "K&C LLC",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Manager of the issuer"
+    },
+    {
+     "name": "Keegan Grant Ensing",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Manager and Member of K&C LLC, the issuer's Manager"
+    },
+    {
+     "name": "Christopher Michael DeClercq",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Manager and Member of K&C LLC, the issuer's Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 1.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607362"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168916/000216891626000001/0002168916-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168916/000216891626000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168916-26-000001",
+     "filed": "2026-12-08",
+     "form": "D",
+     "amount_sold": 50000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2005454-021-500403",
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "form": "D/A",
+   "accession": "0002005454-26-000001",
+   "company": "RHP Partners IV, LP",
+   "cik": "2005454",
+   "ticker": null,
+   "city": "Farmington Hills",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-08",
+   "event_date": "2023-12-22",
+   "amount": 642820000.0,
+   "amount_sold": 642820000.0,
+   "amount_is_estimate": false,
+   "summary": "RHP Partners IV, LP, a Farmington Hills-based private equity fund, disclosed an open-ended (indefinite) raise; $642.8M sold to 14 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "RHP Partners IV GP, LLC",
+     "roles": [
+      "Promoter"
+     ],
+     "clarification": "General Partner of the Issuer"
+    },
+    {
+     "name": "Ross H. Partrich",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 14.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "3C.5"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2023",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": "Private Equity Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-500403"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2005454/000200545426000001/0002005454-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2005454/000200545426000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002005454-25-000002",
+     "filed": "2025-12-09",
+     "form": "D/A",
+     "amount_sold": 642820000.0
+    },
+    {
+     "accession": "0002005454-26-000001",
+     "filed": "2026-12-08",
+     "form": "D/A",
+     "amount_sold": 642820000.0
+    }
+   ],
+   "first_filed": "2025-12-09"
+  },
   {
    "id": "D-2168734-021-607191",
    "type": "M&A",
@@ -36430,81 +36864,6 @@
    },
    "url": "https://www.sec.gov/Archives/edgar/data/95552/000114036125045164/0001140361-25-045164-index.htm",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/95552/000114036125045164/primary_doc.xml"
-  },
-  {
-   "id": "D-2005454-021-500403",
-   "type": "Fundraise",
-   "subtype": "Private Equity Fund",
-   "form": "D/A",
-   "accession": "0002005454-25-000002",
-   "company": "RHP Partners IV, LP",
-   "cik": "2005454",
-   "ticker": null,
-   "city": "Farmington Hills",
-   "state": "MI",
-   "industry": "Pooled Investment Fund",
-   "sector": "Private Funds",
-   "filed": "2025-12-09",
-   "event_date": "2023-12-22",
-   "amount": 642820000.0,
-   "amount_sold": 642820000.0,
-   "amount_is_estimate": false,
-   "summary": "RHP Partners IV, LP, a Farmington Hills-based private equity fund, disclosed an open-ended (indefinite) raise; $642.8M sold to 14 investors. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "RHP Partners IV GP, LLC",
-     "roles": [
-      "Promoter"
-     ],
-     "clarification": "General Partner of the Issuer"
-    },
-    {
-     "name": "Ross H. Partrich",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": null
-    }
-   ],
-   "details": {
-    "total_offering_amount": null,
-    "offering_indefinite": true,
-    "total_remaining": null,
-    "investor_count": 14.0,
-    "minimum_investment": 0.0,
-    "securities": [
-     "Equity",
-     "Pooled Fund Interests"
-    ],
-    "exemptions": [
-     "Rule 506(b)",
-     "Investment Company Act 3(c)",
-     "3C.5"
-    ],
-    "entity_type": "Limited Partnership",
-    "jurisdiction": "Delaware",
-    "year_of_inc": "2023",
-    "revenue_range": "Decline to Disclose",
-    "fund_type": "Private Equity Fund",
-    "is_pooled_fund": true,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-500403"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2005454/000200545425000002/0002005454-25-000002-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2005454/000200545425000002/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0002005454-25-000002",
-     "filed": "2025-12-09",
-     "form": "D/A",
-     "amount_sold": 642820000.0
-    }
-   ]
   },
   {
    "id": "8K-0001336706-25-000012",
