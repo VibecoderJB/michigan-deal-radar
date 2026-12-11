@@ -1,9 +1,360 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T01:29:48Z",
+ "generated_at": "2026-12-11T04:23:42Z",
  "state": "MI",
- "count": 559,
+ "count": 564,
  "deals": [
+  {
+   "id": "D-2169543-021-607738",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002169543-26-000001",
+   "company": "Bell Oak Land Venture LLC",
+   "cik": "2169543",
+   "ticker": null,
+   "city": "Okemos",
+   "state": "MI",
+   "industry": "Other",
+   "sector": "Other",
+   "filed": "2026-12-10",
+   "event_date": "2026-06-06",
+   "amount": 265000.0,
+   "amount_sold": 265000.0,
+   "amount_is_estimate": false,
+   "summary": "Bell Oak Land Venture LLC, an Okemos-based company, filed a $265K equity offering under Rule 506(b); $265K sold.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Bell Oak GP Holdings LLC",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Manager of the Issuer"
+    },
+    {
+     "name": "Dylan Plachta",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Manager of Issuer's Manager"
+    },
+    {
+     "name": "Eric Barkovich",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Manager of Issuer's Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 265000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 0.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607738"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2169543/000216954326000001/0002169543-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169543/000216954326000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002169543-26-000001",
+     "filed": "2026-12-10",
+     "form": "D",
+     "amount_sold": 265000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168372-021-607758",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002168372-26-000001",
+   "company": "GOC Monroe Investors LLC",
+   "cik": "2168372",
+   "ticker": null,
+   "city": "Okemos",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-10",
+   "event_date": "2026-12-09",
+   "amount": 750000.0,
+   "amount_sold": 100000.0,
+   "amount_is_estimate": false,
+   "summary": "GOC Monroe Investors LLC, an Okemos-based residential real estate company, filed a $750K equity offering under Rule 506(b); $100K sold to 2 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Conor McInerney Conor",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 750000.0,
+    "offering_indefinite": false,
+    "total_remaining": 650000.0,
+    "investor_count": 2.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607758"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000001/0002168372-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168372-26-000001",
+     "filed": "2026-12-10",
+     "form": "D",
+     "amount_sold": 100000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168077-021-607689",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002168077-26-000001",
+   "company": "Arbor Crossings Holdings LLC",
+   "cik": "2168077",
+   "ticker": null,
+   "city": "Troy",
+   "state": "MI",
+   "industry": "Other Real Estate",
+   "sector": "Real Estate",
+   "filed": "2026-12-10",
+   "event_date": "2026-11-16",
+   "amount": 6456066.0,
+   "amount_sold": 6456066.0,
+   "amount_is_estimate": false,
+   "summary": "Arbor Crossings Holdings LLC, a Troy-based real estate company, filed a $6.5M equity offering under Rule 506(b); $6.5M sold to 36 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Carly Dietz",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Arbor Crossings Manager LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 6456066.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 36.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607689"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168077/000216807726000001/0002168077-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168077/000216807726000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168077-26-000001",
+     "filed": "2026-12-10",
+     "form": "D",
+     "amount_sold": 6456066.0
+    }
+   ]
+  },
+  {
+   "id": "D-2095109-021-607734",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002095109-26-000004",
+   "company": "Modal Motors Inc.",
+   "cik": "2095109",
+   "ticker": null,
+   "city": "Farmington Hills",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-10",
+   "event_date": "2026-11-13",
+   "amount": 3000000.0,
+   "amount_sold": 100000.0,
+   "amount_is_estimate": false,
+   "summary": "Modal Motors Inc., a Farmington Hills-based technology company, filed a $3M other securities offering under Rule 506(b); $100K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Mark Hanchett",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Kent Helfrich",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Michael Van Steenburg",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Lynn Bishop",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Fatih Arslan",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 3000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 2900000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 100000.0,
+    "securities": [
+     "Simple Agreements for Future Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2024",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607734"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2095109/000209510926000004/0002095109-26-000004-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2095109/000209510926000004/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002095109-26-000004",
+     "filed": "2026-12-10",
+     "form": "D",
+     "amount_sold": 100000.0
+    }
+   ]
+  },
+  {
+   "id": "13D-0001193125-26-493277",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "form": "SCHEDULE 13D/A",
+   "accession": "0001193125-26-493277",
+   "company": "Hagerty, INC.",
+   "cik": "1840776",
+   "ticker": "HGTY",
+   "city": "Traverse City",
+   "state": "MI",
+   "industry": "Insurance",
+   "sector": "Financial Services",
+   "filed": "2026-12-10",
+   "event_date": "2026-11-12",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "State Farm Mutual Automobile Insurance Company reported a 39.7% stake in Hagerty, INC. (HGTY) (Schedule 13D/A amendment 7).",
+   "excerpt": null,
+   "counterparty": "State Farm Mutual Automobile Insurance Company",
+   "items": [],
+   "related_persons": [
+    {
+     "name": "State Farm Mutual Automobile Insurance Company",
+     "roles": [
+      "39.7% of class"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "percent_of_class": 39.7,
+    "security_class": "Class A Common Stock, par value $0.0001 per share",
+    "cusip": "405166109",
+    "amendment_no": "7"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1840776/000119312526493277/0001193125-26-493277-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1840776/000119312526493277/primary_doc.xml"
+  },
   {
    "id": "D-2168952-021-607528",
    "type": "Fundraise",
