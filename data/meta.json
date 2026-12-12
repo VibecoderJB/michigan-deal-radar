@@ -2,48 +2,48 @@
  "coverage_start": "2025-11-08",
  "pipeline_version": "1.0.0",
  "last_run": {
-  "started_at": "2026-12-11T04:23:39Z",
+  "started_at": "2026-12-12T04:11:05Z",
   "window": [
-   "2026-12-01",
-   "2026-12-11"
+   "2026-12-02",
+   "2026-12-12"
   ],
   "sources": {
    "formd": {
     "status": "ok",
     "seen": 14,
-    "new": 4,
-    "skipped": 10,
+    "new": 2,
+    "skipped": 12,
     "errors": 0
    },
    "8k": {
     "status": "ok",
-    "seen": 2,
+    "seen": 1,
     "new": 0,
-    "skipped": 2,
+    "skipped": 1,
     "errors": 0
    },
    "13d": {
     "status": "ok",
-    "seen": 3,
-    "new": 1,
-    "skipped": 2,
+    "seen": 4,
+    "new": 0,
+    "skipped": 4,
     "errors": 0
    }
   },
   "errors": [],
-  "requests": 9,
+  "requests": 6,
   "briefings_written": [],
-  "duration_seconds": 3.6
+  "duration_seconds": 3.4
  },
- "updated_at": "2026-12-11T04:23:42Z",
- "deal_count": 564,
+ "updated_at": "2026-12-12T04:11:09Z",
+ "deal_count": 565,
  "counts_by_type": {
-  "Fundraise": 355,
+  "Fundraise": 356,
   "Stake": 49,
   "M&A": 83,
   "Material Agreement": 77
  },
- "latest_filing": "2026-12-10",
+ "latest_filing": "2026-12-11",
  "earliest_filing": "2025-11-10",
  "state": "Michigan",
  "source": "SEC EDGAR full-text search + filing archives"

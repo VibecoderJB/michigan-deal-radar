@@ -1,9 +1,148 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T04:23:42Z",
+ "generated_at": "2026-12-12T04:11:09Z",
  "state": "MI",
- "count": 564,
+ "count": 565,
  "deals": [
+  {
+   "id": "D-2169969-021-607885",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002169969-26-000001",
+   "company": "NP Grandshire Estates Investors LLC",
+   "cik": "2169969",
+   "ticker": null,
+   "city": "Bloomfield Hills",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-11",
+   "event_date": "2026-10-27",
+   "amount": 10122900.0,
+   "amount_sold": 10122900.0,
+   "amount_is_estimate": false,
+   "summary": "NP Grandshire Estates Investors LLC, a Bloomfield Hills-based residential real estate company, filed an indefinite-size equity offering under Rule 506(b); $10.1M sold to 70 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Jordan Nodel",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 70.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607885"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2169969/000216996926000001/0002169969-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169969/000216996926000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002169969-26-000001",
+     "filed": "2026-12-11",
+     "form": "D",
+     "amount_sold": 10122900.0
+    }
+   ]
+  },
+  {
+   "id": "D-2168372-021-607758",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D/A",
+   "accession": "0002168372-26-000002",
+   "company": "GOC Monroe Investors LLC",
+   "cik": "2168372",
+   "ticker": null,
+   "city": "Okemos",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-11",
+   "event_date": "2026-12-09",
+   "amount": 750000.0,
+   "amount_sold": 325000.0,
+   "amount_is_estimate": false,
+   "summary": "GOC Monroe Investors LLC, an Okemos-based residential real estate company, filed a $750K equity offering under Rule 506(b); $325K sold to 2 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Conor McInerney",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 750000.0,
+    "offering_indefinite": false,
+    "total_remaining": 425000.0,
+    "investor_count": 2.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607758"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000002/0002168372-26-000002-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000002/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168372-26-000001",
+     "filed": "2026-12-10",
+     "form": "D",
+     "amount_sold": 100000.0
+    },
+    {
+     "accession": "0002168372-26-000002",
+     "filed": "2026-12-11",
+     "form": "D/A",
+     "amount_sold": 325000.0
+    }
+   ],
+   "first_filed": "2026-12-10"
+  },
   {
    "id": "D-2169543-021-607738",
    "type": "Fundraise",
@@ -80,72 +219,6 @@
      "filed": "2026-12-10",
      "form": "D",
      "amount_sold": 265000.0
-    }
-   ]
-  },
-  {
-   "id": "D-2168372-021-607758",
-   "type": "Fundraise",
-   "subtype": "Private Placement",
-   "form": "D",
-   "accession": "0002168372-26-000001",
-   "company": "GOC Monroe Investors LLC",
-   "cik": "2168372",
-   "ticker": null,
-   "city": "Okemos",
-   "state": "MI",
-   "industry": "Residential",
-   "sector": "Real Estate",
-   "filed": "2026-12-10",
-   "event_date": "2026-12-09",
-   "amount": 750000.0,
-   "amount_sold": 100000.0,
-   "amount_is_estimate": false,
-   "summary": "GOC Monroe Investors LLC, an Okemos-based residential real estate company, filed a $750K equity offering under Rule 506(b); $100K sold to 2 investors.",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Conor McInerney Conor",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ],
-     "clarification": null
-    }
-   ],
-   "details": {
-    "total_offering_amount": 750000.0,
-    "offering_indefinite": false,
-    "total_remaining": 650000.0,
-    "investor_count": 2.0,
-    "minimum_investment": 0.0,
-    "securities": [
-     "Equity"
-    ],
-    "exemptions": [
-     "Rule 506(b)"
-    ],
-    "entity_type": "Limited Liability Company",
-    "jurisdiction": "Michigan",
-    "year_of_inc": "2026",
-    "revenue_range": "Decline to Disclose",
-    "fund_type": null,
-    "is_pooled_fund": false,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-607758"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000001/0002168372-26-000001-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168372/000216837226000001/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0002168372-26-000001",
-     "filed": "2026-12-10",
-     "form": "D",
-     "amount_sold": 100000.0
     }
    ]
   },
