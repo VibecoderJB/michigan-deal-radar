@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-13T02:51:30Z",
+ "generated_at": "2026-12-14T02:28:17Z",
  "weeks": [
+  {
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-13",
+   "headline": "13 Michigan deals, $690.9M raised — led by RHP Partners IV, LP",
+   "deal_count": 13,
+   "capital_raised": 690890367
+  },
   {
    "week_start": "2026-11-30",
    "week_end": "2026-12-06",

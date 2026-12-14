@@ -1,0 +1,210 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "generated_at": "2026-12-14T02:28:17Z",
+ "headline": "13 Michigan deals, $690.9M raised — led by RHP Partners IV, LP",
+ "stats": {
+  "deal_count": 13,
+  "by_type": {
+   "Fundraise": 11,
+   "M&A": 1,
+   "Material Agreement": 0,
+   "Stake": 1
+  },
+  "capital_raised": 690890367,
+  "capital_targeted": 728520367,
+  "fund_count": 2
+ },
+ "trailing_4wk": {
+  "deal_count": 11.8,
+  "capital_raised": 31216830.0
+ },
+ "change_vs_trailing": {
+  "deal_count_pct": 10.6,
+  "capital_raised_pct": 2113.2
+ },
+ "top_deals": [
+  {
+   "id": "D-2005454-021-500403",
+   "company": "RHP Partners IV, LP",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 642820000.0,
+   "amount_sold": 642820000.0,
+   "amount_is_estimate": false,
+   "summary": "RHP Partners IV, LP, a Farmington Hills-based private equity fund, disclosed an open-ended (indefinite) raise; $642.8M sold to 14 investors. (Amended filing.)",
+   "filed": "2026-12-08"
+  },
+  {
+   "id": "D-2168056-021-607214",
+   "company": "Nox Metals Inc.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Ferndale",
+   "sector": "Technology",
+   "amount": 41161401.0,
+   "amount_sold": 26156401.0,
+   "amount_is_estimate": false,
+   "summary": "Nox Metals Inc., a Ferndale-based technology company, filed a $41.2M equity and options/warrants offering under Rule 506(b); $26.2M sold to 27 investors.",
+   "filed": "2026-12-07"
+  },
+  {
+   "id": "D-2108121-021-607602",
+   "company": "Ionetix Corp / DE /",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Lansing",
+   "sector": "Health Care & Life Sciences",
+   "amount": 20000000.0,
+   "amount_sold": 700000.0,
+   "amount_is_estimate": false,
+   "summary": "Ionetix Corp / DE /, a Lansing-based pharmaceuticals company, filed a $20M equity offering under Rule 506(b); $700K sold to 3 investors.",
+   "filed": "2026-12-09"
+  },
+  {
+   "id": "D-2169969-021-607885",
+   "company": "NP Grandshire Estates Investors LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Bloomfield Hills",
+   "sector": "Real Estate",
+   "amount": 10122900.0,
+   "amount_sold": 10122900.0,
+   "amount_is_estimate": false,
+   "summary": "NP Grandshire Estates Investors LLC, a Bloomfield Hills-based residential real estate company, filed an indefinite-size equity offering under Rule 506(b); $10.1M sold to 70 investors.",
+   "filed": "2026-12-11"
+  },
+  {
+   "id": "D-2168077-021-607689",
+   "company": "Arbor Crossings Holdings LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Troy",
+   "sector": "Real Estate",
+   "amount": 6456066.0,
+   "amount_sold": 6456066.0,
+   "amount_is_estimate": false,
+   "summary": "Arbor Crossings Holdings LLC, a Troy-based real estate company, filed a $6.5M equity offering under Rule 506(b); $6.5M sold to 36 investors.",
+   "filed": "2026-12-10"
+  }
+ ],
+ "new_funds": [
+  {
+   "id": "D-2005454-021-500403",
+   "company": "RHP Partners IV, LP",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 642820000.0,
+   "amount_sold": 642820000.0,
+   "amount_is_estimate": false,
+   "summary": "RHP Partners IV, LP, a Farmington Hills-based private equity fund, disclosed an open-ended (indefinite) raise; $642.8M sold to 14 investors. (Amended filing.)",
+   "filed": "2026-12-08"
+  },
+  {
+   "id": "D-2168952-021-607528",
+   "company": "Xyzw Capital Partners LP",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "city": "Birmingham",
+   "sector": "Private Funds",
+   "amount": 1040000.0,
+   "amount_sold": 1040000.0,
+   "amount_is_estimate": false,
+   "summary": "Xyzw Capital Partners LP, a Birmingham-based hedge fund, disclosed an open-ended (indefinite) raise; $1M sold to 3 investors.",
+   "filed": "2026-12-09"
+  }
+ ],
+ "notable_ma": [
+  {
+   "id": "13D-0001193125-26-493277",
+   "company": "Hagerty, INC.",
+   "ticker": "HGTY",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "Traverse City",
+   "sector": "Financial Services",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "State Farm Mutual Automobile Insurance Company reported a 39.7% stake in Hagerty, INC. (HGTY) (Schedule 13D/A amendment 7).",
+   "filed": "2026-12-10"
+  },
+  {
+   "id": "D-2168734-021-607191",
+   "company": "INVMW Heritage Place Investor LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Detroit",
+   "sector": "Real Estate",
+   "amount": 600000.0,
+   "amount_sold": 600000.0,
+   "amount_is_estimate": false,
+   "summary": "INVMW Heritage Place Investor LLC, a Detroit-based company, filed a Form D tied to a business combination (acquisition or merger); $600K of equity issued to 12 investors.",
+   "filed": "2026-12-07"
+  }
+ ],
+ "material_agreements": [],
+ "top_sectors": [
+  {
+   "sector": "Real Estate",
+   "count": 4,
+   "amount": 17503966.0
+  },
+  {
+   "sector": "Private Funds",
+   "count": 2,
+   "amount": 643860000.0
+  },
+  {
+   "sector": "Technology",
+   "count": 2,
+   "amount": 26256401.0
+  },
+  {
+   "sector": "Health Care & Life Sciences",
+   "count": 2,
+   "amount": 3555000.0
+  },
+  {
+   "sector": "Other",
+   "count": 2,
+   "amount": 315000.0
+  }
+ ],
+ "talking_points": [
+  {
+   "topic": "Capital formation",
+   "text": "Michigan issuers reported $690.9M sold across 11 Form D filings this week, up 2113% vs. the prior 4-week average. The largest was Nox Metals Inc. (Ferndale, Other Technology) targeting $41.2M. Good question to ask: are founders in technology favoring equity rounds over venture debt right now?",
+   "deal_ids": [
+    "D-2168056-021-607214"
+   ]
+  },
+  {
+   "topic": "M&A",
+   "text": "INVMW Heritage Place Investor LLC disclosed a deal. Use it to ask how buyers are valuing Michigan real estate assets and whether consolidation is accelerating.",
+   "deal_ids": [
+    "D-2168734-021-607191"
+   ]
+  },
+  {
+   "topic": "Fund formation",
+   "text": "2 Michigan-based pooled funds filed Form Ds, reporting $643.9M raised so far — led by RHP Partners IV, LP (Private Equity Fund). A natural opener: what are LPs asking Michigan sponsors for in today's fundraising market?",
+   "deal_ids": [
+    "D-2005454-021-500403",
+    "D-2168952-021-607528"
+   ]
+  }
+ ]
+}
