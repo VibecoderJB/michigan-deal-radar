@@ -1,9 +1,82 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T02:28:17Z",
+ "generated_at": "2026-12-15T08:38:52Z",
  "state": "MI",
- "count": 565,
+ "count": 566,
  "deals": [
+  {
+   "id": "D-2169895-021-607932",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002169895-26-000001",
+   "company": "Veriti Intelligence, Inc",
+   "cik": "2169895",
+   "ticker": null,
+   "city": "Jackson",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-14",
+   "event_date": "2026-11-30",
+   "amount": 1500000.0,
+   "amount_sold": 100000.0,
+   "amount_is_estimate": false,
+   "summary": "Veriti Intelligence, Inc, a Jackson-based technology company, filed a $1.5M SAFE offering under Rule 506(b); $100K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "David Matthew Blank",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Chief Executive Officer"
+    },
+    {
+     "name": "Jeffrey Scott Matzen",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1500000.0,
+    "offering_indefinite": false,
+    "total_remaining": 1400000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Simple Agreement for Future Equity (SAFE)"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "$1 - $1,000,000",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-607932"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2169895/000216989526000001/0002169895-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169895/000216989526000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002169895-26-000001",
+     "filed": "2026-12-14",
+     "form": "D",
+     "amount_sold": 100000.0
+    }
+   ]
+  },
   {
    "id": "D-2169969-021-607885",
    "type": "Fundraise",
