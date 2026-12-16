@@ -1,9 +1,310 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T05:01:27Z",
+ "generated_at": "2026-12-16T20:16:20Z",
  "state": "MI",
- "count": 571,
+ "count": 575,
  "deals": [
+  {
+   "id": "D-2170062-021-608440",
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "form": "D",
+   "accession": "0002080612-26-000075",
+   "company": "Pool Doctor of Rhode Island, LLC",
+   "cik": "2170062",
+   "ticker": null,
+   "city": "Bloomfield Hills",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-16",
+   "event_date": "2026-12-04",
+   "amount": 1000.0,
+   "amount_sold": 1000.0,
+   "amount_is_estimate": false,
+   "summary": "Pool Doctor of Rhode Island, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $1K of equity and pooled fund interests issued to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "William Laffrey",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Corden Patrick",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 1.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": "Private Equity Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608440"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2170062/000208061226000075/0002080612-26-000075-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2170062/000208061226000075/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002080612-26-000075",
+     "filed": "2026-12-16",
+     "form": "D",
+     "amount_sold": 1000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2169685-021-608432",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002169685-26-000001",
+   "company": "VS Virginia, LLC",
+   "cik": "2169685",
+   "ticker": null,
+   "city": "Birmingham",
+   "state": "MI",
+   "industry": "Other Real Estate",
+   "sector": "Real Estate",
+   "filed": "2026-12-16",
+   "event_date": "2026-12-03",
+   "amount": 1000000.0,
+   "amount_sold": 1000000.0,
+   "amount_is_estimate": false,
+   "summary": "VS Virginia, LLC, a Birmingham-based real estate company, filed a $1M equity offering under Rule 506(b); $1M sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Gerald Timmis III",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Manager of Manager"
+    },
+    {
+     "name": "Larry Jennings Jr.",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Manager of Manager"
+    },
+    {
+     "name": "Abel Eric",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Executive Officer of Manager of Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 1.0,
+    "minimum_investment": 1000000.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": null,
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608432"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2169685/000216968526000001/0002169685-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2169685/000216968526000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002169685-26-000001",
+     "filed": "2026-12-16",
+     "form": "D",
+     "amount_sold": 1000000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2142268-021-608444",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002142268-26-000003",
+   "company": "TopCar Media LLC",
+   "cik": "2142268",
+   "ticker": null,
+   "city": "Birmingham",
+   "state": "MI",
+   "industry": "Other",
+   "sector": "Other",
+   "filed": "2026-12-16",
+   "event_date": "2026-10-01",
+   "amount": 2000000.0,
+   "amount_sold": 100000.0,
+   "amount_is_estimate": false,
+   "summary": "TopCar Media LLC, a Birmingham-based company, filed a $2M equity offering under Rule 506(b); $100K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Jeffrey Sloan",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 2000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 1900000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 25000.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "No Revenues",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608444"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2142268/000214226826000003/0002142268-26-000003-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2142268/000214226826000003/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002142268-26-000003",
+     "filed": "2026-12-16",
+     "form": "D",
+     "amount_sold": 100000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2029922-021-608424",
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "form": "D",
+   "accession": "0002080612-26-000074",
+   "company": "TPCN Holdings, LLC",
+   "cik": "2029922",
+   "ticker": null,
+   "city": "Bloomfield Hills",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-16",
+   "event_date": "2026-12-04",
+   "amount": 4258000.0,
+   "amount_sold": 4258000.0,
+   "amount_is_estimate": false,
+   "summary": "TPCN Holdings, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $4.3M of equity and pooled fund interests issued to 9 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "None TPCN Intermediate Holdings, LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager of Issuer"
+    },
+    {
+     "name": "Patrick Corden",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "William Laffrey",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 4258000.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 9.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2024",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": "Private Equity Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608424"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2029922/000208061226000074/0002080612-26-000074-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2029922/000208061226000074/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002080612-26-000074",
+     "filed": "2026-12-16",
+     "form": "D",
+     "amount_sold": 4258000.0
+    }
+   ]
+  },
   {
    "id": "D-2170205-021-608254",
    "type": "Fundraise",
