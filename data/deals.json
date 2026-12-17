@@ -1,9 +1,136 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T20:16:20Z",
+ "generated_at": "2026-12-17T17:12:57Z",
  "state": "MI",
- "count": 575,
+ "count": 576,
  "deals": [
+  {
+   "id": "D-1663864-021-255294",
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "form": "D/A",
+   "accession": "0001663864-26-000001",
+   "company": "Marnell Management Fund, L.P.",
+   "cik": "1663864",
+   "ticker": null,
+   "city": "Farmington Hills",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-17",
+   "event_date": "2016-01-01",
+   "amount": 87725000.0,
+   "amount_sold": 87725000.0,
+   "amount_is_estimate": false,
+   "summary": "Marnell Management Fund, L.P., a Farmington Hills-based hedge fund, disclosed an open-ended (indefinite) raise; $87.7M sold to 57 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Stevan Rosenberg",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager of the General Partner of the Issuer"
+    },
+    {
+     "name": ". Marnell Capital LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "General Partner of the Issuer"
+    },
+    {
+     "name": ". Marnell Management LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Investment Manager of the Issuer"
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 57.0,
+    "minimum_investment": 100000.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": null,
+    "revenue_range": null,
+    "fund_type": "Hedge Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 96450.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-255294"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1663864/000166386426000001/0001663864-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1663864/000166386426000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0001663864-25-000003",
+     "filed": "2025-12-31",
+     "form": "D/A",
+     "amount_sold": 78075000.0
+    },
+    {
+     "accession": "0001663864-26-000001",
+     "filed": "2026-12-17",
+     "form": "D/A",
+     "amount_sold": 87725000.0
+    }
+   ],
+   "first_filed": "2025-12-31"
+  },
+  {
+   "id": "8K-0000065270-26-000076",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "form": "8-K",
+   "accession": "0000065270-26-000076",
+   "company": "Methode Electronics Inc",
+   "cik": "65270",
+   "ticker": "MEI",
+   "city": "Southfiled",
+   "state": "MI",
+   "industry": "Electronics & Communications Equipment",
+   "sector": "Technology",
+   "filed": "2026-12-17",
+   "event_date": null,
+   "amount": 100000000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Methode Electronics Inc (MEI) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$100M.",
+   "excerpt": "On December 17, 2026, Methode Electronics, Inc. (the \"Company\"), Hetronic International, Inc., a Delaware corporation (\"HII\"), Grakon, LLC, a Delaware limited liability company, Allgon US Holdings, Inc., a Delaware corporation (\"Purchaser 1\"), and Tele Radio Lysekil AB, a Swedish limited liability company (collectively with Purchaser 1, the \"Purchasers\"), entered into an Equity and Asset Purchase Agreement (the…",
+   "counterparty": null,
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Regulation FD Disclosure",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "3678"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/0000065270-26-000076-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/mei-20261217.htm"
+  },
   {
    "id": "D-2170062-021-608440",
    "type": "M&A",
@@ -35933,88 +36060,6 @@
    },
    "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077626000003/0001840776-26-000003-index.htm",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077626000003/hgty-20251231.htm"
-  },
-  {
-   "id": "D-1663864-021-255294",
-   "type": "Fundraise",
-   "subtype": "Hedge Fund",
-   "form": "D/A",
-   "accession": "0001663864-25-000003",
-   "company": "Marnell Management Fund, L.P.",
-   "cik": "1663864",
-   "ticker": null,
-   "city": "Farmington Hills",
-   "state": "MI",
-   "industry": "Pooled Investment Fund",
-   "sector": "Private Funds",
-   "filed": "2025-12-31",
-   "event_date": "2016-01-01",
-   "amount": 78075000.0,
-   "amount_sold": 78075000.0,
-   "amount_is_estimate": false,
-   "summary": "Marnell Management Fund, L.P., a Farmington Hills-based hedge fund, disclosed an open-ended (indefinite) raise; $78.1M sold to 50 investors. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Stevan Rosenberg",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Manager of the General Partner of the Issuer"
-    },
-    {
-     "name": ". Marnell Capital LLC",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "General Partner of the Issuer"
-    },
-    {
-     "name": ". Marnell Management LLC",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Investment Manager of the Issuer"
-    }
-   ],
-   "details": {
-    "total_offering_amount": null,
-    "offering_indefinite": true,
-    "total_remaining": null,
-    "investor_count": 50.0,
-    "minimum_investment": 100000.0,
-    "securities": [
-     "Equity",
-     "Pooled Fund Interests"
-    ],
-    "exemptions": [
-     "Rule 506(b)",
-     "Investment Company Act 3(c)",
-     "ICA 3(c)(1)"
-    ],
-    "entity_type": "Limited Partnership",
-    "jurisdiction": "Delaware",
-    "year_of_inc": null,
-    "revenue_range": null,
-    "fund_type": "Hedge Fund",
-    "is_pooled_fund": true,
-    "has_non_accredited": false,
-    "sales_commissions": 69115.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-255294"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/1663864/000166386425000003/0001663864-25-000003-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1663864/000166386425000003/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0001663864-25-000003",
-     "filed": "2025-12-31",
-     "form": "D/A",
-     "amount_sold": 78075000.0
-    }
-   ]
   },
   {
    "id": "8K-0001437749-25-039072",
