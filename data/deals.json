@@ -1,9 +1,152 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T16:45:55Z",
+ "generated_at": "2026-12-19T15:53:52Z",
  "state": "MI",
- "count": 579,
+ "count": 581,
  "deals": [
+  {
+   "id": "D-2168790-021-608864",
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "form": "D",
+   "accession": "0002168790-26-000001",
+   "company": "Cinnaire Fund for Housing Limited Partnership 46",
+   "cik": "2168790",
+   "ticker": null,
+   "city": "East Lansing",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-18",
+   "event_date": "2026-12-08",
+   "amount": 212684813.0,
+   "amount_sold": 131700000.0,
+   "amount_is_estimate": false,
+   "summary": "Cinnaire Fund for Housing Limited Partnership 46, an East Lansing-based private equity fund, disclosed a $212.7M raise; $131.7M sold to 11 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Cinnaire 46, LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "General Partner of Issuer"
+    },
+    {
+     "name": "Cinnaire Corporation",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Sole Member of General Partner"
+    },
+    {
+     "name": "Mark McDaniel",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "President and Chief Executive Officer of General Partner"
+    },
+    {
+     "name": "Brett Oumedian",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Financial Officer of General Partner and President of Cinnaire Solutions"
+    },
+    {
+     "name": "Katey Forth",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Operating Officer of General Partner"
+    },
+    {
+     "name": "Lucius Vassar",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Legal Officer and Corporate Secretary of General Partner"
+    },
+    {
+     "name": "Jennifer Everhart",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Impact Officer of General Partner"
+    },
+    {
+     "name": "Josh Ghena",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "President of Cinnaire Equity Partners"
+    },
+    {
+     "name": "Deb Toby",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief People Officer of General Partner"
+    },
+    {
+     "name": "Sarah Greenberg",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "President of Cinnaire Lending"
+    },
+    {
+     "name": "Wendell Johns",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Chairman of the Board of Directors of General Partner and Director of General Partner"
+    },
+    {
+     "name": "Michael J. Taylor",
+     "roles": [
+      "Director"
+     ],
+     "clarification": "Director of General Partner"
+    }
+   ],
+   "details": {
+    "total_offering_amount": 212684813.0,
+    "offering_indefinite": false,
+    "total_remaining": 80984813.0,
+    "investor_count": 11.0,
+    "minimum_investment": 1000000.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": "Private Equity Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608864"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168790/000216879026000001/0002168790-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168790/000216879026000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168790-26-000001",
+     "filed": "2026-12-18",
+     "form": "D",
+     "amount_sold": 131700000.0
+    }
+   ]
+  },
   {
    "id": "D-2126226-021-608827",
    "type": "M&A",
@@ -69,6 +212,221 @@
      "filed": "2026-12-18",
      "form": "D",
      "amount_sold": 8019772.0
+    }
+   ]
+  },
+  {
+   "id": "D-2104255-021-569463",
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "form": "D/A",
+   "accession": "0002104255-26-000004",
+   "company": "QCP Income & Growth Fund, L.P.",
+   "cik": "2104255",
+   "ticker": null,
+   "city": "Ann Arbor",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-18",
+   "event_date": "2025-12-16",
+   "amount": 100000000.0,
+   "amount_sold": 100000000.0,
+   "amount_is_estimate": false,
+   "summary": "QCP Income & Growth Fund, L.P., an Ann Arbor-based investment fund, disclosed an open-ended (indefinite) raise; $100M sold to 1 investor. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "[none] QCP Income and Growth Fund GP, LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "General Partner of the Issuer"
+    },
+    {
+     "name": "William Seth Martin",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager of the General Partner"
+    },
+    {
+     "name": "Michael Martin",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 1.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Pooled Fund Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2025",
+    "revenue_range": null,
+    "fund_type": "Other Investment Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-569463"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2104255/000210425526000004/0002104255-26-000004-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2104255/000210425526000004/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002104255-26-000002",
+     "filed": "2026-01-09",
+     "form": "D",
+     "amount_sold": 100000000.0
+    },
+    {
+     "accession": "0002104255-26-000004",
+     "filed": "2026-12-18",
+     "form": "D/A",
+     "amount_sold": 100000000.0
+    }
+   ],
+   "first_filed": "2026-01-09"
+  },
+  {
+   "id": "D-2021228-021-608957",
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "form": "D",
+   "accession": "0002021228-26-000012",
+   "company": "High Street Holdco, LLC",
+   "cik": "2021228",
+   "ticker": null,
+   "city": "Traverse City",
+   "state": "MI",
+   "industry": "Insurance",
+   "sector": "Financial Services",
+   "filed": "2026-12-18",
+   "event_date": "2026-12-07",
+   "amount": 553378.0,
+   "amount_sold": 553378.0,
+   "amount_is_estimate": false,
+   "summary": "High Street Holdco, LLC, a Traverse City-based company, filed a Form D tied to a business combination (acquisition or merger); $553.4K of equity issued to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Scott Wick",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Michael Price",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Nathan Ott",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "David Coneway",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Avery Zuck",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Emma Riza",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "James Hutchinson",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "J. Karl Sherill, Jr.",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Angela Williams",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Eli Brewster",
+     "roles": [
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 553378.0,
+    "offering_indefinite": false,
+    "total_remaining": 0.0,
+    "investor_count": 1.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": null,
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-608957"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2021228/000202122826000012/0002021228-26-000012-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2021228/000202122826000012/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002021228-26-000012",
+     "filed": "2026-12-18",
+     "form": "D",
+     "amount_sold": 553378.0
     }
    ]
   },
@@ -35818,85 +36176,6 @@
    },
    "url": "https://www.sec.gov/Archives/edgar/data/55135/000117494726000034/0001174947-26-000034-index.htm",
    "doc_url": "https://www.sec.gov/Archives/edgar/data/55135/000117494726000034/primary_doc.xml"
-  },
-  {
-   "id": "D-2104255-021-569463",
-   "type": "Fundraise",
-   "subtype": "Other Investment Fund",
-   "form": "D",
-   "accession": "0002104255-26-000002",
-   "company": "QCP Income & Growth Fund, L.P.",
-   "cik": "2104255",
-   "ticker": null,
-   "city": "Ann Arbor",
-   "state": "MI",
-   "industry": "Pooled Investment Fund",
-   "sector": "Private Funds",
-   "filed": "2026-01-09",
-   "event_date": "2025-12-16",
-   "amount": 100000000.0,
-   "amount_sold": 100000000.0,
-   "amount_is_estimate": false,
-   "summary": "QCP Income & Growth Fund, L.P., an Ann Arbor-based investment fund, disclosed an open-ended (indefinite) raise; $100M sold to 1 investor.",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "[none] QCP Income and Growth Fund GP, LLC",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "General Partner of the Issuer"
-    },
-    {
-     "name": "William Seth Martin",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Manager of the General Partner"
-    },
-    {
-     "name": "Michael Martin",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": null
-    }
-   ],
-   "details": {
-    "total_offering_amount": null,
-    "offering_indefinite": true,
-    "total_remaining": null,
-    "investor_count": 1.0,
-    "minimum_investment": 0.0,
-    "securities": [
-     "Pooled Fund Interests"
-    ],
-    "exemptions": [
-     "Rule 506(b)"
-    ],
-    "entity_type": "Limited Partnership",
-    "jurisdiction": "Delaware",
-    "year_of_inc": "2025",
-    "revenue_range": null,
-    "fund_type": "Other Investment Fund",
-    "is_pooled_fund": true,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-569463"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2104255/000210425526000002/0002104255-26-000002-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2104255/000210425526000002/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0002104255-26-000002",
-     "filed": "2026-01-09",
-     "form": "D",
-     "amount_sold": 100000000.0
-    }
-   ]
   },
   {
    "id": "D-1808694-021-569362",
