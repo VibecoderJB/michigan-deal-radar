@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-20T16:08:13Z",
+ "generated_at": "2026-12-21T20:13:40Z",
  "weeks": [
+  {
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "headline": "19 Michigan deals, $345.7M raised — led by Cinnaire Fund for Housing Limited Partnership 46",
+   "deal_count": 19,
+   "capital_raised": 345700000
+  },
   {
    "week_start": "2026-12-07",
    "week_end": "2026-12-13",

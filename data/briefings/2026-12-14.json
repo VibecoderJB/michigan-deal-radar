@@ -1,0 +1,354 @@
+{
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "generated_at": "2026-12-21T20:13:40Z",
+ "headline": "19 Michigan deals, $345.7M raised — led by Cinnaire Fund for Housing Limited Partnership 46",
+ "stats": {
+  "deal_count": 19,
+  "by_type": {
+   "Fundraise": 11,
+   "M&A": 6,
+   "Material Agreement": 2,
+   "Stake": 0
+  },
+  "capital_raised": 345700000,
+  "capital_targeted": 446484813,
+  "fund_count": 6
+ },
+ "trailing_4wk": {
+  "deal_count": 12.5,
+  "capital_raised": 198842107.2
+ },
+ "change_vs_trailing": {
+  "deal_count_pct": 52.0,
+  "capital_raised_pct": 73.9
+ },
+ "top_deals": [
+  {
+   "id": "D-2168790-021-608864",
+   "company": "Cinnaire Fund for Housing Limited Partnership 46",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "East Lansing",
+   "sector": "Private Funds",
+   "amount": 212684813.0,
+   "amount_sold": 131700000.0,
+   "amount_is_estimate": false,
+   "summary": "Cinnaire Fund for Housing Limited Partnership 46, an East Lansing-based private equity fund, disclosed a $212.7M raise; $131.7M sold to 11 investors.",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-2104255-021-569463",
+   "company": "QCP Income & Growth Fund, L.P.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "city": "Ann Arbor",
+   "sector": "Private Funds",
+   "amount": 100000000.0,
+   "amount_sold": 100000000.0,
+   "amount_is_estimate": false,
+   "summary": "QCP Income & Growth Fund, L.P., an Ann Arbor-based investment fund, disclosed an open-ended (indefinite) raise; $100M sold to 1 investor. (Amended filing.)",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "8K-0000065270-26-000076",
+   "company": "Methode Electronics Inc",
+   "ticker": "MEI",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Southfiled",
+   "sector": "Technology",
+   "amount": 100000000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Methode Electronics Inc (MEI) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$100M.",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "D-1663864-021-255294",
+   "company": "Marnell Management Fund, L.P.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 87725000.0,
+   "amount_sold": 87725000.0,
+   "amount_is_estimate": false,
+   "summary": "Marnell Management Fund, L.P., a Farmington Hills-based hedge fund, disclosed an open-ended (indefinite) raise; $87.7M sold to 57 investors. (Amended filing.)",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "D-1589984-021-608231",
+   "company": "Dart Financial Corp",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Mason",
+   "sector": "Financial Services",
+   "amount": 20000000.0,
+   "amount_sold": 3500000.0,
+   "amount_is_estimate": false,
+   "summary": "Dart Financial Corp, a Mason-based commercial banking company, filed a $20M debt offering under Rule 506(b); $3.5M sold to 2 investors.",
+   "filed": "2026-12-15"
+  }
+ ],
+ "new_funds": [
+  {
+   "id": "D-2168790-021-608864",
+   "company": "Cinnaire Fund for Housing Limited Partnership 46",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Equity Fund",
+   "city": "East Lansing",
+   "sector": "Private Funds",
+   "amount": 212684813.0,
+   "amount_sold": 131700000.0,
+   "amount_is_estimate": false,
+   "summary": "Cinnaire Fund for Housing Limited Partnership 46, an East Lansing-based private equity fund, disclosed a $212.7M raise; $131.7M sold to 11 investors.",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-2104255-021-569463",
+   "company": "QCP Income & Growth Fund, L.P.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "city": "Ann Arbor",
+   "sector": "Private Funds",
+   "amount": 100000000.0,
+   "amount_sold": 100000000.0,
+   "amount_is_estimate": false,
+   "summary": "QCP Income & Growth Fund, L.P., an Ann Arbor-based investment fund, disclosed an open-ended (indefinite) raise; $100M sold to 1 investor. (Amended filing.)",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-1663864-021-255294",
+   "company": "Marnell Management Fund, L.P.",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 87725000.0,
+   "amount_sold": 87725000.0,
+   "amount_is_estimate": false,
+   "summary": "Marnell Management Fund, L.P., a Farmington Hills-based hedge fund, disclosed an open-ended (indefinite) raise; $87.7M sold to 57 investors. (Amended filing.)",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "D-1680304-021-270312",
+   "company": "Kimball Capital Partners, LP",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "city": "Canton",
+   "sector": "Private Funds",
+   "amount": 15000000.0,
+   "amount_sold": 15000000.0,
+   "amount_is_estimate": false,
+   "summary": "Kimball Capital Partners, LP, a Canton-based hedge fund, disclosed an open-ended (indefinite) raise; $15M sold to 16 investors. (Amended filing.)",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "D-2126226-021-608827",
+   "company": "O2 Drilling Holdings, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 8019772.0,
+   "amount_sold": 8019772.0,
+   "amount_is_estimate": false,
+   "summary": "O2 Drilling Holdings, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $8M of equity and pooled fund interests issued to 11 investors.",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-2029922-021-608424",
+   "company": "TPCN Holdings, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 4258000.0,
+   "amount_sold": 4258000.0,
+   "amount_is_estimate": false,
+   "summary": "TPCN Holdings, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $4.3M of equity and pooled fund interests issued to 9 investors.",
+   "filed": "2026-12-16"
+  }
+ ],
+ "notable_ma": [
+  {
+   "id": "D-2126226-021-608827",
+   "company": "O2 Drilling Holdings, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 8019772.0,
+   "amount_sold": 8019772.0,
+   "amount_is_estimate": false,
+   "summary": "O2 Drilling Holdings, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $8M of equity and pooled fund interests issued to 11 investors.",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-2021228-021-608957",
+   "company": "High Street Holdco, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Traverse City",
+   "sector": "Financial Services",
+   "amount": 553378.0,
+   "amount_sold": 553378.0,
+   "amount_is_estimate": false,
+   "summary": "High Street Holdco, LLC, a Traverse City-based company, filed a Form D tied to a business combination (acquisition or merger); $553.4K of equity issued to 1 investor.",
+   "filed": "2026-12-18"
+  },
+  {
+   "id": "D-2021228-021-608629",
+   "company": "High Street Holdco, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Traverse City",
+   "sector": "Financial Services",
+   "amount": 3150000.0,
+   "amount_sold": 3150000.0,
+   "amount_is_estimate": false,
+   "summary": "High Street Holdco, LLC, a Traverse City-based company, filed a Form D tied to a business combination (acquisition or merger); $3.1M of equity and options/warrants issued to 1 investor.",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "8K-0000065270-26-000076",
+   "company": "Methode Electronics Inc",
+   "ticker": "MEI",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "city": "Southfiled",
+   "sector": "Technology",
+   "amount": 100000000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "Methode Electronics Inc (MEI) disclosed a definitive merger/acquisition agreement; filing cites a figure of ~$100M.",
+   "filed": "2026-12-17"
+  },
+  {
+   "id": "D-2170062-021-608440",
+   "company": "Pool Doctor of Rhode Island, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 1000.0,
+   "amount_sold": 1000.0,
+   "amount_is_estimate": false,
+   "summary": "Pool Doctor of Rhode Island, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $1K of equity and pooled fund interests issued to 1 investor.",
+   "filed": "2026-12-16"
+  },
+  {
+   "id": "D-2029922-021-608424",
+   "company": "TPCN Holdings, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 4258000.0,
+   "amount_sold": 4258000.0,
+   "amount_is_estimate": false,
+   "summary": "TPCN Holdings, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $4.3M of equity and pooled fund interests issued to 9 investors.",
+   "filed": "2026-12-16"
+  }
+ ],
+ "material_agreements": [
+  {
+   "id": "8K-0001140361-26-048160",
+   "company": "DT Midstream, Inc.",
+   "ticker": "DTM",
+   "type": "Material Agreement",
+   "subtype": "Credit Facility",
+   "city": "Detroit",
+   "sector": "Energy & Utilities",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "DT Midstream, Inc. (DTM) entered into a material definitive agreement (credit facility).",
+   "filed": "2026-12-15"
+  },
+  {
+   "id": "8K-0000037996-26-000222",
+   "company": "Ford Motor Co",
+   "ticker": "F",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "city": "Dearborn",
+   "sector": "Manufacturing & Automotive",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Ford Motor Co (F) entered into a material definitive agreement.",
+   "filed": "2026-12-15"
+  }
+ ],
+ "top_sectors": [
+  {
+   "sector": "Private Funds",
+   "count": 9,
+   "amount": 351278772.0
+  },
+  {
+   "sector": "Financial Services",
+   "count": 3,
+   "amount": 7203378.0
+  },
+  {
+   "sector": "Other",
+   "count": 2,
+   "amount": 2100000.0
+  },
+  {
+   "sector": "Technology",
+   "count": 2,
+   "amount": 100000.0
+  },
+  {
+   "sector": "Real Estate",
+   "count": 1,
+   "amount": 1000000.0
+  }
+ ],
+ "talking_points": [
+  {
+   "topic": "Capital formation",
+   "text": "Michigan issuers reported $345.7M sold across 11 Form D filings this week, up 74% vs. the prior 4-week average. The largest was Dart Financial Corp (Mason, Commercial Banking) targeting $20M. Good question to ask: are founders in financial services favoring equity rounds over venture debt right now?",
+   "deal_ids": [
+    "D-1589984-021-608231"
+   ]
+  },
+  {
+   "topic": "M&A",
+   "text": "Methode Electronics Inc (MEI) disclosed a deal. It was one of 6 M&A filings this week. Use it to ask how buyers are valuing Michigan technology assets and whether consolidation is accelerating.",
+   "deal_ids": [
+    "D-2126226-021-608827",
+    "D-2021228-021-608957",
+    "D-2021228-021-608629"
+   ]
+  },
+  {
+   "topic": "Fund formation",
+   "text": "9 Michigan-based pooled funds filed Form Ds, reporting $351.3M raised so far — led by Cinnaire Fund for Housing Limited Partnership 46 (Private Equity Fund). A natural opener: what are LPs asking Michigan sponsors for in today's fundraising market?",
+   "deal_ids": [
+    "D-2168790-021-608864",
+    "D-2104255-021-569463",
+    "D-1663864-021-255294"
+   ]
+  }
+ ]
+}
