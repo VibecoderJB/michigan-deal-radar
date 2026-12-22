@@ -1,9 +1,285 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:13:40Z",
+ "generated_at": "2026-12-22T17:57:59Z",
  "state": "MI",
- "count": 581,
+ "count": 584,
  "deals": [
+  {
+   "id": "D-2168284-021-609192",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002168284-26-000001",
+   "company": "Helios Core Holding, Inc.",
+   "cik": "2168284",
+   "ticker": null,
+   "city": "Novi",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-22",
+   "event_date": "2026-10-08",
+   "amount": 1500000.0,
+   "amount_sold": 250000.0,
+   "amount_is_estimate": false,
+   "summary": "Helios Core Holding, Inc., a Novi-based technology company, filed a $1.5M options/warrants and SAFE offering under Rule 506(b); $250K sold to 1 investor.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Scott McIsaac",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Leonard Landale",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "Venkateshwara Thotakura",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1500000.0,
+    "offering_indefinite": false,
+    "total_remaining": 1250000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 50000.0,
+    "securities": [
+     "Options/Warrants",
+     "Simple Agreement for Future Equity (SAFE), the shares of Issuer capital stock into which the SAFE may convert, and the shares of Issuer capital stock into which those shares may convert"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Corporation",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2025",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-609192"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2168284/000216828426000001/0002168284-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2168284/000216828426000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002168284-26-000001",
+     "filed": "2026-12-22",
+     "form": "D",
+     "amount_sold": 250000.0
+    }
+   ]
+  },
+  {
+   "id": "D-2145482-021-592647",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D/A",
+   "accession": "0002145482-26-000003",
+   "company": "Shrink Software LLC",
+   "cik": "2145482",
+   "ticker": null,
+   "city": "Grand Rapids",
+   "state": "MI",
+   "industry": "Other Technology",
+   "sector": "Technology",
+   "filed": "2026-12-22",
+   "event_date": "2026-08-21",
+   "amount": 1000000.0,
+   "amount_sold": 30000.0,
+   "amount_is_estimate": false,
+   "summary": "Shrink Software LLC, a Grand Rapids-based technology company, filed a $1M debt offering under Rule 506(b); $30K sold to 1 investor. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Schierbeek Ventures S LLC",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Managing Member of the issuer"
+    },
+    {
+     "name": "Timothy John Schierbeek",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": "Chief Executive Officer; Manager of Schierbeek Ventures LLC, the issuer's Managing Member"
+    },
+    {
+     "name": "Daniel Jason Bradish",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Chief Technology Officer"
+    },
+    {
+     "name": "Bradley J Oostindie",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 970000.0,
+    "investor_count": 1.0,
+    "minimum_investment": 30000.0,
+    "securities": [
+     "Debt"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2023",
+    "revenue_range": "$1 - $1,000,000",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-592647"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2145482/000214548226000003/0002145482-26-000003-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2145482/000214548226000003/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002145482-26-000001",
+     "filed": "2026-07-30",
+     "form": "D",
+     "amount_sold": 0.0
+    },
+    {
+     "accession": "0002145482-26-000002",
+     "filed": "2026-08-21",
+     "form": "D/A",
+     "amount_sold": 30000.0
+    },
+    {
+     "accession": "0002145482-26-000003",
+     "filed": "2026-12-22",
+     "form": "D/A",
+     "amount_sold": 30000.0
+    }
+   ],
+   "first_filed": "2026-07-30"
+  },
+  {
+   "id": "8K-0001783398-26-000147",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "form": "8-K",
+   "accession": "0001783398-26-000147",
+   "company": "UWM Holdings Corp",
+   "cik": "1783398",
+   "ticker": "UWMC",
+   "city": "Pontiac",
+   "state": "MI",
+   "industry": "Banking & Credit",
+   "sector": "Financial Services",
+   "filed": "2026-12-21",
+   "event_date": null,
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "UWM Holdings Corp (UWMC) entered into a material definitive agreement.",
+   "excerpt": "Certificates of Amendment On December 15, 2026, UWM Holdings Corporation, a Delaware corporation (the \"Company\") filed three certificates of amendment (the \"Certificates of Amendment\") with the Secretary of State of the State of Delaware for the purpose of amending the Company's Amended and Restated Certificate of Incorporation, including the certificate of designation of Series A-1 Preferred Stock (the \"Series A-1…",
+   "counterparty": null,
+   "items": [
+    "1.01",
+    "5.03",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Amendments to Articles or Bylaws",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "6162"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1783398/000178339826000147/0001783398-26-000147-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1783398/000178339826000147/xbrl-20261215.htm"
+  },
+  {
+   "id": "13D-0001842002-26-000032",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "form": "SCHEDULE 13D/A",
+   "accession": "0001842002-26-000032",
+   "company": "UWM Holdings Corporation",
+   "cik": "1783398",
+   "ticker": "UWMC",
+   "city": "Pontiac",
+   "state": "MI",
+   "industry": "Banking & Credit",
+   "sector": "Financial Services",
+   "filed": "2026-12-21",
+   "event_date": "2026-12-15",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Mat Ishbia and others reported a 80.2% stake in UWM Holdings Corporation (UWMC) (Schedule 13D/A amendment 18).",
+   "excerpt": "Item 4 of the Schedule 13D is hereby amended by the addition of the following: Amended and Restated Agreements On December 15, 2026, UWM Holdings Corporation, a Delaware corporation (the \"Company\") filed three certificates of amendment (the \"Certificates of Amendment\") with the Secretary of State of the State of Delaware for the purpose of amending the Company's Amended and Restated Certificate of Incorporation…",
+   "counterparty": "Mat Ishbia",
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Mat Ishbia",
+     "roles": [
+      "80.2% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "SFS Holding Corp.",
+     "roles": [
+      "78.5% of class"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "SFS Capital Group, LLC",
+     "roles": [
+      "24.1% of class"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "percent_of_class": 80.2,
+    "security_class": "Class A Common Stock, par value $0.0001 per share",
+    "cusip": "91823B109",
+    "amendment_no": "18"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1783398/000184200226000032/0001842002-26-000032-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1783398/000184200226000032/primary_doc.xml"
+  },
   {
    "id": "D-2168790-021-608864",
    "type": "Fundraise",
@@ -14624,94 +14900,6 @@
      "amount_sold": 4000000.0
     }
    ]
-  },
-  {
-   "id": "D-2145482-021-592647",
-   "type": "Fundraise",
-   "subtype": "Private Placement",
-   "form": "D/A",
-   "accession": "0002145482-26-000002",
-   "company": "Shrink Software LLC",
-   "cik": "2145482",
-   "ticker": null,
-   "city": "Grand Rapids",
-   "state": "MI",
-   "industry": "Other Technology",
-   "sector": "Technology",
-   "filed": "2026-08-21",
-   "event_date": "2026-08-21",
-   "amount": 1000000.0,
-   "amount_sold": 30000.0,
-   "amount_is_estimate": false,
-   "summary": "Shrink Software LLC, a Grand Rapids-based technology company, filed a $1M debt offering under Rule 506(b); $30K sold to 1 investor. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Schierbeek Ventures LLC",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ],
-     "clarification": "Managing Member of the issuer"
-    },
-    {
-     "name": "Timothy John Schierbeek",
-     "roles": [
-      "Executive Officer",
-      "Director"
-     ],
-     "clarification": "Chief Executive Officer; Manager of Schierbeek Ventures LLC, the issuer's Managing Member"
-    },
-    {
-     "name": "Daniel Jason Bradish",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Chief Technology Officer"
-    }
-   ],
-   "details": {
-    "total_offering_amount": 1000000.0,
-    "offering_indefinite": false,
-    "total_remaining": 970000.0,
-    "investor_count": 1.0,
-    "minimum_investment": 30000.0,
-    "securities": [
-     "Debt"
-    ],
-    "exemptions": [
-     "Rule 506(b)"
-    ],
-    "entity_type": "Limited Liability Company",
-    "jurisdiction": "Michigan",
-    "year_of_inc": "2023",
-    "revenue_range": "$1 - $1,000,000",
-    "fund_type": null,
-    "is_pooled_fund": false,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-592647"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2145482/000214548226000002/0002145482-26-000002-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2145482/000214548226000002/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0002145482-26-000001",
-     "filed": "2026-07-30",
-     "form": "D",
-     "amount_sold": 0.0
-    },
-    {
-     "accession": "0002145482-26-000002",
-     "filed": "2026-08-21",
-     "form": "D/A",
-     "amount_sold": 30000.0
-    }
-   ],
-   "first_filed": "2026-07-30"
   },
   {
    "id": "D-2133877-021-590928",
