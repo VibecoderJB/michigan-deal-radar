@@ -2,17 +2,17 @@
  "coverage_start": "2025-11-08",
  "pipeline_version": "1.0.0",
  "last_run": {
-  "started_at": "2026-12-23T17:53:35Z",
+  "started_at": "2026-12-24T17:42:47Z",
   "window": [
-   "2026-12-13",
-   "2026-12-23"
+   "2026-12-14",
+   "2026-12-24"
   ],
   "sources": {
    "formd": {
     "status": "ok",
-    "seen": 26,
-    "new": 6,
-    "skipped": 20,
+    "seen": 28,
+    "new": 2,
+    "skipped": 26,
     "errors": 0
    },
    "8k": {
@@ -31,15 +31,15 @@
    }
   },
   "errors": [],
-  "requests": 16,
+  "requests": 11,
   "briefings_written": [],
-  "duration_seconds": 12.8
+  "duration_seconds": 12.0
  },
- "updated_at": "2026-12-23T17:53:48Z",
- "deal_count": 589,
+ "updated_at": "2026-12-24T17:42:59Z",
+ "deal_count": 590,
  "counts_by_type": {
   "M&A": 90,
-  "Fundraise": 369,
+  "Fundraise": 370,
   "Material Agreement": 80,
   "Stake": 50
  },

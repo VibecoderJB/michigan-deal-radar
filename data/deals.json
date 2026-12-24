@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T17:53:48Z",
+ "generated_at": "2026-12-24T17:42:59Z",
  "state": "MI",
- "count": 589,
+ "count": 590,
  "deals": [
   {
    "id": "D-2171665-021-609474",
@@ -71,6 +71,163 @@
      "amount_sold": 1000.0
     }
    ]
+  },
+  {
+   "id": "D-2170408-021-609595",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002170408-26-000001",
+   "company": "NP Northland Investors LLC",
+   "cik": "2170408",
+   "ticker": null,
+   "city": "Bloomfield Hills",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-23",
+   "event_date": "2026-10-27",
+   "amount": 2181525.0,
+   "amount_sold": 2181525.0,
+   "amount_is_estimate": false,
+   "summary": "NP Northland Investors LLC, a Bloomfield Hills-based residential real estate company, filed an indefinite-size equity offering under Rule 506(b); $2.2M sold to 71 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Jordan Nodel",
+     "roles": [
+      "Executive Officer",
+      "Director"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 71.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Equity"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "Decline to Disclose",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-609595"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/0002170408-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2170408/000217040826000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002170408-26-000001",
+     "filed": "2026-12-23",
+     "form": "D",
+     "amount_sold": 2181525.0
+    }
+   ]
+  },
+  {
+   "id": "D-2094513-021-566270",
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "form": "D/A",
+   "accession": "0001493152-26-058217",
+   "company": "Call Up Fund 1, LLC",
+   "cik": "2094513",
+   "ticker": null,
+   "city": "Farmington Hills",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-23",
+   "event_date": "2025-11-05",
+   "amount": 10000000.0,
+   "amount_sold": 1525000.0,
+   "amount_is_estimate": false,
+   "summary": "Call Up Fund 1, LLC, a Farmington Hills-based investment fund, disclosed a $10M raise; $1.5M sold to 8 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Maxwell Eisenberg",
+     "roles": [
+      "Executive Officer",
+      "Promoter"
+     ],
+     "clarification": null
+    },
+    {
+     "name": "George Robert Connolly",
+     "roles": [
+      "Executive Officer",
+      "Promoter"
+     ],
+     "clarification": null
+    }
+   ],
+   "details": {
+    "total_offering_amount": 10000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 8475000.0,
+    "investor_count": 8.0,
+    "minimum_investment": 100000.0,
+    "securities": [
+     "Equity",
+     "Pooled Fund Interests",
+     "Class A Units of membership interests."
+    ],
+    "exemptions": [
+     "Rule 506(c)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2025",
+    "revenue_range": null,
+    "fund_type": "Other Investment Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-566270"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2094513/000149315226058217/0001493152-26-058217-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2094513/000149315226058217/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0001493152-25-026839",
+     "filed": "2025-12-09",
+     "form": "D",
+     "amount_sold": 0.0
+    },
+    {
+     "accession": "0001493152-26-021110",
+     "filed": "2026-05-04",
+     "form": "D/A",
+     "amount_sold": 825000.0
+    },
+    {
+     "accession": "0001493152-26-058217",
+     "filed": "2026-12-23",
+     "form": "D/A",
+     "amount_sold": 1525000.0
+    }
+   ],
+   "first_filed": "2025-12-09"
   },
   {
    "id": "D-2171234-021-609308",
@@ -25875,80 +26032,6 @@
      "amount_sold": 450000.0
     }
    ]
-  },
-  {
-   "id": "D-2094513-021-566270",
-   "type": "Fundraise",
-   "subtype": "Private Placement",
-   "form": "D/A",
-   "accession": "0001493152-26-021110",
-   "company": "Call Up Fund 1, LLC",
-   "cik": "2094513",
-   "ticker": null,
-   "city": "Farmington Hills",
-   "state": "MI",
-   "industry": "Investing",
-   "sector": "Financial Services",
-   "filed": "2026-05-04",
-   "event_date": "2025-11-05",
-   "amount": 10000000.0,
-   "amount_sold": 825000.0,
-   "amount_is_estimate": false,
-   "summary": "Call Up Fund 1, LLC, a Farmington Hills-based investment company, filed a $10M equity and other securities offering under Rule 506(c); $825K sold to 5 investors. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Maxwell Eisenberg",
-     "roles": [
-      "Executive Officer",
-      "Promoter"
-     ],
-     "clarification": null
-    }
-   ],
-   "details": {
-    "total_offering_amount": 10000000.0,
-    "offering_indefinite": false,
-    "total_remaining": 9175000.0,
-    "investor_count": 5.0,
-    "minimum_investment": 100000.0,
-    "securities": [
-     "Equity",
-     "Class A Units of membership interests."
-    ],
-    "exemptions": [
-     "Rule 506(c)"
-    ],
-    "entity_type": "Limited Liability Company",
-    "jurisdiction": "Delaware",
-    "year_of_inc": "2025",
-    "revenue_range": "Decline to Disclose",
-    "fund_type": null,
-    "is_pooled_fund": false,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": false,
-    "file_number": "021-566270"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/2094513/000149315226021110/0001493152-26-021110-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2094513/000149315226021110/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0001493152-25-026839",
-     "filed": "2025-12-09",
-     "form": "D",
-     "amount_sold": 0.0
-    },
-    {
-     "accession": "0001493152-26-021110",
-     "filed": "2026-05-04",
-     "form": "D/A",
-     "amount_sold": 825000.0
-    }
-   ],
-   "first_filed": "2025-12-09"
   },
   {
    "id": "8K-0001104659-26-053482",
