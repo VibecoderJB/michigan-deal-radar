@@ -2,17 +2,17 @@
  "coverage_start": "2025-11-08",
  "pipeline_version": "1.0.0",
  "last_run": {
-  "started_at": "2026-12-26T16:50:53Z",
+  "started_at": "2026-12-27T17:22:39Z",
   "window": [
-   "2026-12-16",
-   "2026-12-26"
+   "2026-12-17",
+   "2026-12-27"
   ],
   "sources": {
    "formd": {
     "status": "ok",
-    "seen": 24,
+    "seen": 20,
     "new": 0,
-    "skipped": 24,
+    "skipped": 20,
     "errors": 0
    },
    "8k": {
@@ -33,9 +33,9 @@
   "errors": [],
   "requests": 6,
   "briefings_written": [],
-  "duration_seconds": 3.0
+  "duration_seconds": 1.9
  },
- "updated_at": "2026-12-26T16:50:56Z",
+ "updated_at": "2026-12-27T17:22:41Z",
  "deal_count": 590,
  "counts_by_type": {
   "M&A": 90,
