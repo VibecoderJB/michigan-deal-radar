@@ -1,0 +1,225 @@
+{
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "generated_at": "2026-12-28T21:29:14Z",
+ "headline": "11 Michigan deals, $27.4M raised — led by Bfc Cct Nc Holdings LLC",
+ "stats": {
+  "deal_count": 11,
+  "by_type": {
+   "Fundraise": 8,
+   "M&A": 1,
+   "Material Agreement": 1,
+   "Stake": 1
+  },
+  "capital_raised": 27353525,
+  "capital_targeted": 54908525,
+  "fund_count": 1
+ },
+ "trailing_4wk": {
+  "deal_count": 15.5,
+  "capital_raised": 265043207.2
+ },
+ "change_vs_trailing": {
+  "deal_count_pct": -29.0,
+  "capital_raised_pct": -89.7
+ },
+ "top_deals": [
+  {
+   "id": "D-2171017-021-609406",
+   "company": "Bfc Cct Nc Holdings LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Southfield",
+   "sector": "Real Estate",
+   "amount": 21300000.0,
+   "amount_sold": 21300000.0,
+   "amount_is_estimate": false,
+   "summary": "Bfc Cct Nc Holdings LLC, a Southfield-based real estate company, filed a $21.3M equity and pooled fund interests offering under Rule 506(b); $21.3M sold to 31 investors.",
+   "filed": "2026-12-22"
+  },
+  {
+   "id": "D-1901423-021-609399",
+   "company": "Reefworks LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Traverse City",
+   "sector": "Energy & Utilities",
+   "amount": 15000000.0,
+   "amount_sold": 40000.0,
+   "amount_is_estimate": false,
+   "summary": "Reefworks LLC, a Traverse City-based oil and gas company, filed a $15M equity offering under Rule 506(b); $40K sold to 1 investor.",
+   "filed": "2026-12-22"
+  },
+  {
+   "id": "D-2094513-021-566270",
+   "company": "Call Up Fund 1, LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 10000000.0,
+   "amount_sold": 1525000.0,
+   "amount_is_estimate": false,
+   "summary": "Call Up Fund 1, LLC, a Farmington Hills-based investment fund, disclosed a $10M raise; $1.5M sold to 8 investors. (Amended filing.)",
+   "filed": "2026-12-23"
+  },
+  {
+   "id": "D-2170408-021-609595",
+   "company": "NP Northland Investors LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Bloomfield Hills",
+   "sector": "Real Estate",
+   "amount": 2181525.0,
+   "amount_sold": 2181525.0,
+   "amount_is_estimate": false,
+   "summary": "NP Northland Investors LLC, a Bloomfield Hills-based residential real estate company, filed an indefinite-size equity offering under Rule 506(b); $2.2M sold to 71 investors.",
+   "filed": "2026-12-23"
+  },
+  {
+   "id": "D-1901423-021-609393",
+   "company": "Reefworks LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "city": "Traverse City",
+   "sector": "Energy & Utilities",
+   "amount": 2027000.0,
+   "amount_sold": 2027000.0,
+   "amount_is_estimate": false,
+   "summary": "Reefworks LLC, a Traverse City-based oil and gas company, filed an indefinite-size equity and options/warrants offering under Rule 506(b); $2M sold to 26 investors. (Amended filing.)",
+   "filed": "2026-12-22"
+  }
+ ],
+ "new_funds": [
+  {
+   "id": "D-2094513-021-566270",
+   "company": "Call Up Fund 1, LLC",
+   "ticker": null,
+   "type": "Fundraise",
+   "subtype": "Other Investment Fund",
+   "city": "Farmington Hills",
+   "sector": "Private Funds",
+   "amount": 10000000.0,
+   "amount_sold": 1525000.0,
+   "amount_is_estimate": false,
+   "summary": "Call Up Fund 1, LLC, a Farmington Hills-based investment fund, disclosed a $10M raise; $1.5M sold to 8 investors. (Amended filing.)",
+   "filed": "2026-12-23"
+  },
+  {
+   "id": "D-2171665-021-609474",
+   "company": "Western Drilling Acquisition, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 1000.0,
+   "amount_sold": 1000.0,
+   "amount_is_estimate": false,
+   "summary": "Western Drilling Acquisition, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $1K of equity and pooled fund interests issued to 1 investor.",
+   "filed": "2026-12-23"
+  }
+ ],
+ "notable_ma": [
+  {
+   "id": "D-2171665-021-609474",
+   "company": "Western Drilling Acquisition, LLC",
+   "ticker": null,
+   "type": "M&A",
+   "subtype": "Business Combination (Form D)",
+   "city": "Bloomfield Hills",
+   "sector": "Private Funds",
+   "amount": 1000.0,
+   "amount_sold": 1000.0,
+   "amount_is_estimate": false,
+   "summary": "Western Drilling Acquisition, LLC, a Bloomfield Hills-based fund, filed a Form D tied to a business combination (acquisition or merger); $1K of equity and pooled fund interests issued to 1 investor.",
+   "filed": "2026-12-23"
+  },
+  {
+   "id": "13D-0001842002-26-000032",
+   "company": "UWM Holdings Corporation",
+   "ticker": "UWMC",
+   "type": "Stake",
+   "subtype": "13D Amendment",
+   "city": "Pontiac",
+   "sector": "Financial Services",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Mat Ishbia and others reported a 80.2% stake in UWM Holdings Corporation (UWMC) (Schedule 13D/A amendment 18).",
+   "filed": "2026-12-21"
+  }
+ ],
+ "material_agreements": [
+  {
+   "id": "8K-0001783398-26-000147",
+   "company": "UWM Holdings Corp",
+   "ticker": "UWMC",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "city": "Pontiac",
+   "sector": "Financial Services",
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "UWM Holdings Corp (UWMC) entered into a material definitive agreement.",
+   "filed": "2026-12-21"
+  }
+ ],
+ "top_sectors": [
+  {
+   "sector": "Real Estate",
+   "count": 3,
+   "amount": 23481525.0
+  },
+  {
+   "sector": "Energy & Utilities",
+   "count": 2,
+   "amount": 2067000.0
+  },
+  {
+   "sector": "Private Funds",
+   "count": 2,
+   "amount": 1526000.0
+  },
+  {
+   "sector": "Technology",
+   "count": 2,
+   "amount": 280000.0
+  },
+  {
+   "sector": "Financial Services",
+   "count": 2,
+   "amount": 0.0
+  }
+ ],
+ "talking_points": [
+  {
+   "topic": "Capital formation",
+   "text": "Michigan issuers reported $27.4M sold across 8 Form D filings this week, down 90% vs. the prior 4-week average. The largest was Bfc Cct Nc Holdings LLC (Southfield, Other Real Estate) targeting $21.3M. Good question to ask: are founders in real estate favoring equity rounds over venture debt right now?",
+   "deal_ids": [
+    "D-2171017-021-609406"
+   ]
+  },
+  {
+   "topic": "M&A",
+   "text": "Western Drilling Acquisition, LLC disclosed a deal. Use it to ask how buyers are valuing Michigan private funds assets and whether consolidation is accelerating.",
+   "deal_ids": [
+    "D-2171665-021-609474"
+   ]
+  },
+  {
+   "topic": "Fund formation",
+   "text": "2 Michigan-based pooled funds filed Form Ds, reporting $1.5M raised so far — led by Call Up Fund 1, LLC (Other Investment Fund). A natural opener: what are LPs asking Michigan sponsors for in today's fundraising market?",
+   "deal_ids": [
+    "D-2094513-021-566270",
+    "D-2171665-021-609474"
+   ]
+  }
+ ]
+}
