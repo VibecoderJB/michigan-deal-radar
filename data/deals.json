@@ -1,9 +1,177 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T18:50:05Z",
+ "generated_at": "2026-12-30T20:39:44Z",
  "state": "MI",
- "count": 590,
+ "count": 591,
  "deals": [
+  {
+   "id": "D-1973968-021-479334",
+   "type": "Fundraise",
+   "subtype": "Hedge Fund",
+   "form": "D/A",
+   "accession": "0001973968-26-000004",
+   "company": "Brock Pond Fund L.P.",
+   "cik": "1973968",
+   "ticker": null,
+   "city": "Ann Arbor",
+   "state": "MI",
+   "industry": "Pooled Investment Fund",
+   "sector": "Private Funds",
+   "filed": "2026-12-30",
+   "event_date": "2026-02-01",
+   "amount": 40250000.0,
+   "amount_sold": 40250000.0,
+   "amount_is_estimate": false,
+   "summary": "Brock Pond Fund L.P., an Ann Arbor-based hedge fund, disclosed an open-ended (indefinite) raise; $40.2M sold to 7 investors. (Amended filing.)",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Brock Pond LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "General Partner of the Issuer"
+    },
+    {
+     "name": "Brock Pond Capital Partners LLC",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Investment Manager of the Issuer"
+    },
+    {
+     "name": "Prasad Phatak",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Managing Member of the General Partner and the Investment Manager"
+    }
+   ],
+   "details": {
+    "total_offering_amount": null,
+    "offering_indefinite": true,
+    "total_remaining": null,
+    "investor_count": 7.0,
+    "minimum_investment": 0.0,
+    "securities": [
+     "Pooled Fund Interests",
+     "Limited Partnership Interests"
+    ],
+    "exemptions": [
+     "Rule 506(b)",
+     "Investment Company Act 3(c)",
+     "ICA 3(c)(1)"
+    ],
+    "entity_type": "Limited Partnership",
+    "jurisdiction": "Delaware",
+    "year_of_inc": "2023",
+    "revenue_range": null,
+    "fund_type": "Hedge Fund",
+    "is_pooled_fund": true,
+    "has_non_accredited": false,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-479334"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1973968/000197396826000004/0001973968-26-000004-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1973968/000197396826000004/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0001973968-26-000002",
+     "filed": "2026-01-07",
+     "form": "D/A",
+     "amount_sold": 0.0
+    },
+    {
+     "accession": "0001973968-26-000004",
+     "filed": "2026-12-30",
+     "form": "D/A",
+     "amount_sold": 40250000.0
+    }
+   ],
+   "first_filed": "2026-01-07"
+  },
+  {
+   "id": "D-2172362-021-610034",
+   "type": "Fundraise",
+   "subtype": "Private Placement",
+   "form": "D",
+   "accession": "0002172362-26-000001",
+   "company": "2411 14th Street LLC",
+   "cik": "2172362",
+   "ticker": null,
+   "city": "Detroit",
+   "state": "MI",
+   "industry": "Residential",
+   "sector": "Real Estate",
+   "filed": "2026-12-29",
+   "event_date": "2026-11-29",
+   "amount": 1000000.0,
+   "amount_sold": 950000.0,
+   "amount_is_estimate": false,
+   "summary": "2411 14th Street LLC, a Detroit-based residential real estate company, filed a $1M debt offering under Rule 506(b); $950K sold to 9 investors.",
+   "excerpt": null,
+   "counterparty": null,
+   "items": [],
+   "related_persons": [
+    {
+     "name": "Lukas Andrew Bondy",
+     "roles": [
+      "Executive Officer"
+     ],
+     "clarification": "Manager of the Issuer, a manager-managed limited liability company."
+    },
+    {
+     "name": "Zachary Thomas Schossau",
+     "roles": [
+      "Promoter"
+     ],
+     "clarification": "Minority member of the Issuer."
+    },
+    {
+     "name": "Jeremy Schossau",
+     "roles": [
+      "Promoter"
+     ],
+     "clarification": "Minority member of the Issuer."
+    }
+   ],
+   "details": {
+    "total_offering_amount": 1000000.0,
+    "offering_indefinite": false,
+    "total_remaining": 50000.0,
+    "investor_count": 9.0,
+    "minimum_investment": 50000.0,
+    "securities": [
+     "Debt"
+    ],
+    "exemptions": [
+     "Rule 506(b)"
+    ],
+    "entity_type": "Limited Liability Company",
+    "jurisdiction": "Michigan",
+    "year_of_inc": "2026",
+    "revenue_range": "No Revenues",
+    "fund_type": null,
+    "is_pooled_fund": false,
+    "has_non_accredited": true,
+    "sales_commissions": 0.0,
+    "first_sale_yet_to_occur": false,
+    "file_number": "021-610034"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/2172362/000217236226000001/0002172362-26-000001-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2172362/000217236226000001/primary_doc.xml",
+   "filings": [
+    {
+     "accession": "0002172362-26-000001",
+     "filed": "2026-12-29",
+     "form": "D",
+     "amount_sold": 950000.0
+    }
+   ]
+  },
   {
    "id": "D-2171665-021-609474",
    "type": "M&A",
@@ -37098,88 +37266,6 @@
      "filed": "2026-01-07",
      "form": "D",
      "amount_sold": 125000.0
-    }
-   ]
-  },
-  {
-   "id": "D-1973968-021-479334",
-   "type": "Fundraise",
-   "subtype": "Hedge Fund",
-   "form": "D/A",
-   "accession": "0001973968-26-000002",
-   "company": "Brock Pond Fund L.P.",
-   "cik": "1973968",
-   "ticker": null,
-   "city": "Ann Arbor",
-   "state": "MI",
-   "industry": "Pooled Investment Fund",
-   "sector": "Private Funds",
-   "filed": "2026-01-07",
-   "event_date": null,
-   "amount": 0.0,
-   "amount_sold": 0.0,
-   "amount_is_estimate": false,
-   "summary": "Brock Pond Fund L.P., an Ann Arbor-based hedge fund, disclosed an open-ended (indefinite) raise; $0 sold. (Amended filing.)",
-   "excerpt": null,
-   "counterparty": null,
-   "items": [],
-   "related_persons": [
-    {
-     "name": "Brock Pond LLC",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "General Partner of the Issuer"
-    },
-    {
-     "name": "Brock Pond Capital Partners LLC",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Investment Manager of the Issuer"
-    },
-    {
-     "name": "Prasad Phatak",
-     "roles": [
-      "Executive Officer"
-     ],
-     "clarification": "Managing Member of the General Partner and the Investment Manager"
-    }
-   ],
-   "details": {
-    "total_offering_amount": null,
-    "offering_indefinite": true,
-    "total_remaining": null,
-    "investor_count": 0.0,
-    "minimum_investment": 0.0,
-    "securities": [
-     "Pooled Fund Interests",
-     "Limited Partnership Interests"
-    ],
-    "exemptions": [
-     "Rule 506(b)",
-     "Investment Company Act 3(c)",
-     "ICA 3(c)(1)"
-    ],
-    "entity_type": "Limited Partnership",
-    "jurisdiction": "Delaware",
-    "year_of_inc": "2023",
-    "revenue_range": null,
-    "fund_type": "Hedge Fund",
-    "is_pooled_fund": true,
-    "has_non_accredited": false,
-    "sales_commissions": 0.0,
-    "first_sale_yet_to_occur": true,
-    "file_number": "021-479334"
-   },
-   "url": "https://www.sec.gov/Archives/edgar/data/1973968/000197396826000002/0001973968-26-000002-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1973968/000197396826000002/primary_doc.xml",
-   "filings": [
-    {
-     "accession": "0001973968-26-000002",
-     "filed": "2026-01-07",
-     "form": "D/A",
-     "amount_sold": 0.0
     }
    ]
   },
