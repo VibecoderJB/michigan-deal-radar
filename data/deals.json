@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T20:39:44Z",
+ "generated_at": "2026-12-31T18:43:02Z",
  "state": "MI",
- "count": 591,
+ "count": 592,
  "deals": [
   {
    "id": "D-1973968-021-479334",
@@ -92,6 +92,44 @@
     }
    ],
    "first_filed": "2026-01-07"
+  },
+  {
+   "id": "8K-0000917251-26-000080",
+   "type": "Material Agreement",
+   "subtype": "Material Agreement",
+   "form": "8-K",
+   "accession": "0000917251-26-000080",
+   "company": "Agree Realty Corp",
+   "cik": "917251",
+   "ticker": "ADC",
+   "city": "Royal Oak",
+   "state": "MI",
+   "industry": "REIT",
+   "sector": "Real Estate",
+   "filed": "2026-12-30",
+   "event_date": null,
+   "amount": null,
+   "amount_sold": null,
+   "amount_is_estimate": false,
+   "summary": "Agree Realty Corp (ADC) entered into a material definitive agreement.",
+   "excerpt": "The information under",
+   "counterparty": null,
+   "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Departure/Election of Directors or Officers",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "6798"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000080/0000917251-26-000080-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000080/adc-20261230.htm"
   },
   {
    "id": "D-2172362-021-610034",
