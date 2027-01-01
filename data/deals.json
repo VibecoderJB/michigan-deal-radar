@@ -1,9 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T18:43:02Z",
+ "generated_at": "2027-01-01T18:51:29Z",
  "state": "MI",
- "count": 592,
+ "count": 593,
  "deals": [
+  {
+   "id": "8K-0001213900-26-134616",
+   "type": "M&A",
+   "subtype": "Definitive Agreement",
+   "form": "8-K",
+   "accession": "0001213900-26-134616",
+   "company": "ENDRA Life Sciences Inc.",
+   "cik": "1681682",
+   "ticker": "NDRA",
+   "city": "Ann Arbor",
+   "state": "MI",
+   "industry": "Medical Devices",
+   "sector": "Health Care & Life Sciences",
+   "filed": "2026-12-31",
+   "event_date": null,
+   "amount": 2450000.0,
+   "amount_sold": null,
+   "amount_is_estimate": true,
+   "summary": "ENDRA Life Sciences Inc. (NDRA) disclosed a definitive merger/acquisition agreement with ASP Isotopes Inc.; filing cites a figure of ~$2.5M.",
+   "excerpt": "Second Amendment to Agreement and Plan of Merger As previously disclosed, on June 25, 2026, ENDRA Life Sciences Inc., a Delaware corporation (\"ENDRA\" or the \"Company\"), entered into an Agreement and Plan of Merger (the \"Merger Agreement\"), by and among ASP Isotopes Inc. (\"ASPI\"), a Delaware corporation, Noble Africa LLC, a Delaware limited liability company and a direct, wholly-owned subsidiary of ASPI (\"Noble…",
+   "counterparty": "ASP Isotopes Inc.",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "related_persons": [],
+   "details": {
+    "item_titles": [
+     "Entry into a Material Definitive Agreement",
+     "Financial Statements and Exhibits"
+    ],
+    "sic": "3845"
+   },
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/ea0317162-8k425_endra.htm"
+  },
   {
    "id": "D-1973968-021-479334",
    "type": "Fundraise",
